@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-21T18:28:19.368236Z",
+  "updated_at": "2026-11-23T09:12:57.979620Z",
   "scores": {
     "order_block_setups": {
       "bullish": [
@@ -264,6 +264,19 @@
           }
         },
         {
+          "ticker": "ASELS",
+          "total_score": -2.5,
+          "close": 327.0,
+          "status": "ACTIVE",
+          "ob": {
+            "candle_date": "27/10/2026",
+            "entry1": 331.0,
+            "entry2": 327.94,
+            "entry3": 324.88,
+            "status": "ACTIVE"
+          }
+        },
+        {
           "ticker": "SISE",
           "total_score": 0.0,
           "close": 32.18,
@@ -340,6 +353,19 @@
             "entry1": 37.08,
             "entry2": 37.22,
             "entry3": 37.36,
+            "status": "WAITING"
+          }
+        },
+        {
+          "ticker": "ASELS",
+          "total_score": -2.5,
+          "close": 327.0,
+          "status": "WAITING",
+          "ob": {
+            "candle_date": "19/11/2026",
+            "entry1": 350.5,
+            "entry2": 352.75,
+            "entry3": 355.0,
             "status": "WAITING"
           }
         },
@@ -837,68 +863,80 @@
       "id": 3,
       "ticker": "ASELS",
       "name": "Aselsan Elektronik Sanayi ve Ticaret A.Ş.",
-      "close": 327.25,
+      "close": 327.0,
       "open": 333.75,
       "high": 335.5,
       "low": 325.25,
       "wema_bands": {
-        "mid": null,
-        "upper_green": null,
-        "lower_red": null
+        "mid": 346.4,
+        "upper_green": 329.08,
+        "lower_red": 363.73
       },
       "scores": {
-        "total_score": 0.0,
+        "total_score": -2.5,
         "rsi_score": 0,
-        "pivot_score": 0,
-        "order_block_score": 0.0
+        "pivot_score": 0.5,
+        "order_block_score": -3.0
       },
       "order_block": {
-        "bullish": null,
-        "bearish": null
+        "bullish": {
+          "candle_date": "27/10/2026",
+          "entry1": 331.0,
+          "entry2": 327.94,
+          "entry3": 324.88,
+          "status": "ACTIVE"
+        },
+        "bearish": {
+          "candle_date": "19/11/2026",
+          "entry1": 350.5,
+          "entry2": 352.75,
+          "entry3": 355.0,
+          "status": "WAITING"
+        }
       },
       "rsi": {
-        "value": 0.0,
+        "value": 41.01,
         "divergence": "NONE"
       },
       "pivots": {
-        "daily": 0.0,
-        "weekly": 0.0,
-        "monthly": 0.0,
+        "daily": 339.58,
+        "weekly": 341.83,
+        "monthly": 349.92,
         "daily_levels": {
-          "r1": null,
-          "r2": null,
-          "r3": null,
-          "s1": null,
-          "s2": null,
-          "s3": null
+          "r1": 344.42,
+          "r2": 351.83,
+          "r3": 356.67,
+          "s1": 332.17,
+          "s2": 327.33,
+          "s3": 319.92
         },
         "weekly_levels": {
-          "r1": null,
-          "r2": null,
-          "r3": null,
-          "s1": null,
-          "s2": null,
-          "s3": null
+          "r1": 354.67,
+          "r2": 363.83,
+          "r3": 376.67,
+          "s1": 332.67,
+          "s2": 319.83,
+          "s3": 310.67
         },
         "monthly_levels": {
-          "r1": null,
-          "r2": null,
-          "r3": null,
-          "s1": null,
-          "s2": null,
-          "s3": null
+          "r1": 381.33,
+          "r2": 415.67,
+          "r3": 515.75,
+          "s1": 315.58,
+          "s2": 284.17,
+          "s3": 249.83
         }
       },
       "ema": {
-        "EMA_5": 0.0,
-        "EMA_8": 0.0,
-        "EMA_13": 0.0,
-        "EMA_21": 0.0,
-        "EMA_34": 0.0,
-        "EMA_55": 0.0,
-        "EMA_89": 0.0,
-        "EMA_144": 0.0,
-        "EMA_233": 0.0
+        "EMA_5": 336.91,
+        "EMA_8": 338.87,
+        "EMA_13": 340.3,
+        "EMA_21": 342.32,
+        "EMA_34": 346.35,
+        "EMA_55": 352.18,
+        "EMA_89": 356.72,
+        "EMA_144": 352.59,
+        "EMA_233": 331.5
       }
     },
     {
