@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T20:04:07.164030Z",
+  "updated_at": "2026-12-03T14:44:21.325060Z",
   "scores": {
     "order_block_setups": {
       "bullish": [
@@ -157,6 +157,19 @@
             "entry2": 73.44,
             "entry3": 72.88,
             "status": "WAITING"
+          }
+        },
+        {
+          "ticker": "SASA",
+          "total_score": -1.0,
+          "close": 1.47,
+          "status": "ACTIVE",
+          "ob": {
+            "candle_date": "01/12/2026",
+            "entry1": 1.43,
+            "entry2": 1.42,
+            "entry3": 1.41,
+            "status": "ACTIVE"
           }
         },
         {
@@ -379,19 +392,6 @@
             "entry1": 194.6,
             "entry2": 195.6,
             "entry3": 196.6,
-            "status": "WAITING"
-          }
-        },
-        {
-          "ticker": "SASA",
-          "total_score": 3.0,
-          "close": 1.38,
-          "status": "WAITING",
-          "ob": {
-            "candle_date": "02/12/2026",
-            "entry1": 1.48,
-            "entry2": 1.49,
-            "entry3": 1.5,
             "status": "WAITING"
           }
         },
@@ -639,6 +639,19 @@
             "entry1": 293.5,
             "entry2": 297.19,
             "entry3": 300.88,
+            "status": "WAITING"
+          }
+        },
+        {
+          "ticker": "SASA",
+          "total_score": -1.0,
+          "close": 1.47,
+          "status": "WAITING",
+          "ob": {
+            "candle_date": "17/11/2026",
+            "entry1": 1.63,
+            "entry2": 1.64,
+            "entry3": 1.66,
             "status": "WAITING"
           }
         },
@@ -2157,46 +2170,52 @@
       "id": 19,
       "ticker": "SASA",
       "name": "Sasa Polyester Sanayi A.Ş.",
-      "close": 1.38,
-      "open": 1.48,
-      "high": 1.49,
-      "low": 1.36,
+      "close": 1.47,
+      "open": 1.46,
+      "high": 1.48,
+      "low": 1.45,
       "wema_bands": {
-        "mid": 1.59,
-        "upper_green": 1.51,
-        "lower_red": 1.67
+        "mid": 1.6,
+        "upper_green": 1.52,
+        "lower_red": 1.69
       },
       "scores": {
-        "total_score": 3.0,
-        "rsi_score": 3,
-        "pivot_score": 0,
-        "order_block_score": 0.0
+        "total_score": -1.0,
+        "rsi_score": 0,
+        "pivot_score": -0.5,
+        "order_block_score": -0.5
       },
       "order_block": {
-        "bullish": null,
+        "bullish": {
+          "candle_date": "01/12/2026",
+          "entry1": 1.43,
+          "entry2": 1.42,
+          "entry3": 1.41,
+          "status": "ACTIVE"
+        },
         "bearish": {
-          "candle_date": "02/12/2026",
-          "entry1": 1.48,
-          "entry2": 1.49,
-          "entry3": 1.5,
+          "candle_date": "17/11/2026",
+          "entry1": 1.63,
+          "entry2": 1.64,
+          "entry3": 1.66,
           "status": "WAITING"
         }
       },
       "rsi": {
-        "value": 31.14,
-        "divergence": "BULLISH"
+        "value": 36.76,
+        "divergence": "NONE"
       },
       "pivots": {
-        "daily": 1.47,
+        "daily": 1.45,
         "weekly": 1.42,
         "monthly": 1.5,
         "daily_levels": {
-          "r1": 1.48,
-          "r2": 1.5,
+          "r1": 1.47,
+          "r2": 1.49,
           "r3": 1.51,
-          "s1": 1.45,
-          "s2": 1.44,
-          "s3": 1.42
+          "s1": 1.43,
+          "s2": 1.41,
+          "s3": 1.39
         },
         "weekly_levels": {
           "r1": 1.46,
@@ -2216,15 +2235,15 @@
         }
       },
       "ema": {
-        "EMA_5": 1.43,
-        "EMA_8": 1.45,
-        "EMA_13": 1.48,
-        "EMA_21": 1.54,
-        "EMA_34": 1.65,
-        "EMA_55": 1.81,
-        "EMA_89": 2.03,
-        "EMA_144": 2.3,
-        "EMA_233": 2.66
+        "EMA_5": 1.45,
+        "EMA_8": 1.47,
+        "EMA_13": 1.49,
+        "EMA_21": 1.55,
+        "EMA_34": 1.66,
+        "EMA_55": 1.82,
+        "EMA_89": 2.04,
+        "EMA_144": 2.32,
+        "EMA_233": 2.67
       }
     },
     {
