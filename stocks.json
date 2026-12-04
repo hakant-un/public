@@ -1,38 +1,51 @@
 {
-  "updated_at": "2026-12-03T14:44:21.325060Z",
+  "updated_at": "2026-12-04T12:59:08.861151Z",
   "scores": {
     "order_block_setups": {
       "bullish": [
         {
+          "ticker": "THYAO",
+          "total_score": -0.5,
+          "close": 319.0,
+          "status": "ACTIVE",
+          "ob": {
+            "candle_date": "03/12/2026",
+            "entry1": 314.75,
+            "entry2": 313.38,
+            "entry3": 312.0,
+            "status": "ACTIVE"
+          }
+        },
+        {
           "ticker": "AKBNK",
-          "total_score": 4.0,
-          "close": 60.7,
-          "status": "WAITING",
+          "total_score": 2.5,
+          "close": 59.2,
+          "status": "ACTIVE",
           "ob": {
             "candle_date": "02/12/2026",
             "entry1": 58.95,
             "entry2": 58.64,
             "entry3": 58.33,
-            "status": "WAITING"
+            "status": "ACTIVE"
           }
         },
         {
           "ticker": "GARAN",
-          "total_score": -0.5,
-          "close": 143.0,
-          "status": "WAITING",
+          "total_score": -2.0,
+          "close": 140.0,
+          "status": "ACTIVE",
           "ob": {
             "candle_date": "02/12/2026",
             "entry1": 140.0,
             "entry2": 139.3,
             "entry3": 138.6,
-            "status": "WAITING"
+            "status": "ACTIVE"
           }
         },
         {
           "ticker": "YKBNK",
-          "total_score": 1.5,
-          "close": 32.94,
+          "total_score": 0.5,
+          "close": 32.72,
           "status": "ACTIVE",
           "ob": {
             "candle_date": "02/12/2026",
@@ -44,8 +57,8 @@
         },
         {
           "ticker": "AEFES",
-          "total_score": 0.5,
-          "close": 15.24,
+          "total_score": -0.5,
+          "close": 15.17,
           "status": "ACTIVE",
           "ob": {
             "candle_date": "01/12/2026",
@@ -57,8 +70,8 @@
         },
         {
           "ticker": "ASELS",
-          "total_score": -0.5,
-          "close": 333.75,
+          "total_score": -2.0,
+          "close": 329.25,
           "status": "ACTIVE",
           "ob": {
             "candle_date": "01/12/2026",
@@ -70,8 +83,8 @@
         },
         {
           "ticker": "ASTOR",
-          "total_score": -0.5,
-          "close": 162.5,
+          "total_score": 0.5,
+          "close": 159.6,
           "status": "ACTIVE",
           "ob": {
             "candle_date": "01/12/2026",
@@ -83,8 +96,8 @@
         },
         {
           "ticker": "ENKAI",
-          "total_score": -0.5,
-          "close": 81.5,
+          "total_score": 0.0,
+          "close": 80.0,
           "status": "WAITING",
           "ob": {
             "candle_date": "01/12/2026",
@@ -96,8 +109,8 @@
         },
         {
           "ticker": "FROTO",
-          "total_score": -0.5,
-          "close": 68.85,
+          "total_score": -3.0,
+          "close": 66.35,
           "status": "ACTIVE",
           "ob": {
             "candle_date": "01/12/2026",
@@ -108,22 +121,9 @@
           }
         },
         {
-          "ticker": "KRDMD",
-          "total_score": -0.5,
-          "close": 36.86,
-          "status": "ACTIVE",
-          "ob": {
-            "candle_date": "01/12/2026",
-            "entry1": 36.24,
-            "entry2": 36.01,
-            "entry3": 35.78,
-            "status": "ACTIVE"
-          }
-        },
-        {
           "ticker": "MGROS",
-          "total_score": -0.5,
-          "close": 418.0,
+          "total_score": -1.0,
+          "close": 404.5,
           "status": "ACTIVE",
           "ob": {
             "candle_date": "01/12/2026",
@@ -135,8 +135,8 @@
         },
         {
           "ticker": "PETKM",
-          "total_score": -0.5,
-          "close": 15.38,
+          "total_score": -3.0,
+          "close": 14.8,
           "status": "ACTIVE",
           "ob": {
             "candle_date": "01/12/2026",
@@ -148,8 +148,8 @@
         },
         {
           "ticker": "SAHOL",
-          "total_score": -0.5,
-          "close": 78.45,
+          "total_score": 0.5,
+          "close": 77.3,
           "status": "WAITING",
           "ob": {
             "candle_date": "01/12/2026",
@@ -160,22 +160,9 @@
           }
         },
         {
-          "ticker": "SASA",
-          "total_score": -1.0,
-          "close": 1.47,
-          "status": "ACTIVE",
-          "ob": {
-            "candle_date": "01/12/2026",
-            "entry1": 1.43,
-            "entry2": 1.42,
-            "entry3": 1.41,
-            "status": "ACTIVE"
-          }
-        },
-        {
           "ticker": "SISE",
-          "total_score": -0.5,
-          "close": 32.0,
+          "total_score": -2.0,
+          "close": 31.42,
           "status": "ACTIVE",
           "ob": {
             "candle_date": "01/12/2026",
@@ -187,8 +174,8 @@
         },
         {
           "ticker": "TAVHL",
-          "total_score": -1.0,
-          "close": 303.0,
+          "total_score": -0.5,
+          "close": 293.0,
           "status": "WAITING",
           "ob": {
             "candle_date": "01/12/2026",
@@ -199,22 +186,9 @@
           }
         },
         {
-          "ticker": "THYAO",
-          "total_score": -0.5,
-          "close": 317.25,
-          "status": "ACTIVE",
-          "ob": {
-            "candle_date": "01/12/2026",
-            "entry1": 311.25,
-            "entry2": 309.12,
-            "entry3": 307.0,
-            "status": "ACTIVE"
-          }
-        },
-        {
           "ticker": "TRMET",
           "total_score": 0.5,
-          "close": 107.0,
+          "close": 105.9,
           "status": "WAITING",
           "ob": {
             "candle_date": "01/12/2026",
@@ -226,34 +200,34 @@
         },
         {
           "ticker": "TUPRS",
-          "total_score": 1.5,
-          "close": 352.25,
-          "status": "WAITING",
+          "total_score": -3.0,
+          "close": 326.5,
+          "status": "ACTIVE",
           "ob": {
             "candle_date": "01/12/2026",
             "entry1": 330.5,
             "entry2": 328.5,
             "entry3": 326.5,
-            "status": "WAITING"
+            "status": "ACTIVE"
           }
         },
         {
           "ticker": "BIMAS",
-          "total_score": 0.5,
-          "close": 370.0,
-          "status": "WAITING",
+          "total_score": -0.5,
+          "close": 365.75,
+          "status": "ACTIVE",
           "ob": {
             "candle_date": "27/11/2026",
             "entry1": 358.25,
             "entry2": 356.19,
             "entry3": 354.12,
-            "status": "WAITING"
+            "status": "ACTIVE"
           }
         },
         {
           "ticker": "PGSUS",
           "total_score": -0.5,
-          "close": 150.2,
+          "close": 151.3,
           "status": "ACTIVE",
           "ob": {
             "candle_date": "27/11/2026",
@@ -265,34 +239,34 @@
         },
         {
           "ticker": "TCELL",
-          "total_score": 0.5,
-          "close": 88.75,
-          "status": "WAITING",
+          "total_score": 0.0,
+          "close": 86.5,
+          "status": "ACTIVE",
           "ob": {
             "candle_date": "27/11/2026",
             "entry1": 86.55,
             "entry2": 86.1,
             "entry3": 85.65,
-            "status": "WAITING"
+            "status": "ACTIVE"
           }
         },
         {
           "ticker": "TTKOM",
-          "total_score": 0.5,
-          "close": 46.1,
-          "status": "WAITING",
+          "total_score": -0.5,
+          "close": 44.86,
+          "status": "ACTIVE",
           "ob": {
             "candle_date": "27/11/2026",
             "entry1": 44.36,
             "entry2": 44.03,
             "entry3": 43.71,
-            "status": "WAITING"
+            "status": "ACTIVE"
           }
         },
         {
           "ticker": "GUBRF",
           "total_score": 0.5,
-          "close": 286.0,
+          "close": 288.0,
           "status": "WAITING",
           "ob": {
             "candle_date": "26/11/2026",
@@ -305,7 +279,7 @@
         {
           "ticker": "TOASO",
           "total_score": 0.5,
-          "close": 248.0,
+          "close": 241.7,
           "status": "WAITING",
           "ob": {
             "candle_date": "06/11/2026",
@@ -316,22 +290,9 @@
           }
         },
         {
-          "ticker": "EKGYO",
-          "total_score": 0.0,
-          "close": 15.86,
-          "status": "ACTIVE",
-          "ob": {
-            "candle_date": "02/11/2026",
-            "entry1": 16.11,
-            "entry2": 15.89,
-            "entry3": 15.67,
-            "status": "ACTIVE"
-          }
-        },
-        {
           "ticker": "ISCTR",
           "total_score": -0.5,
-          "close": 12.04,
+          "close": 11.96,
           "status": "ACTIVE",
           "ob": {
             "candle_date": "02/11/2026",
@@ -344,7 +305,7 @@
         {
           "ticker": "VAKBN",
           "total_score": 0.5,
-          "close": 30.64,
+          "close": 30.32,
           "status": "WAITING",
           "ob": {
             "candle_date": "12/08/2026",
@@ -357,9 +318,152 @@
       ],
       "bearish": [
         {
-          "ticker": "BIMAS",
+          "ticker": "AKBNK",
+          "total_score": 2.5,
+          "close": 59.2,
+          "status": "WAITING",
+          "ob": {
+            "candle_date": "03/12/2026",
+            "entry1": 61.0,
+            "entry2": 61.46,
+            "entry3": 61.92,
+            "status": "WAITING"
+          }
+        },
+        {
+          "ticker": "ASTOR",
           "total_score": 0.5,
-          "close": 370.0,
+          "close": 159.6,
+          "status": "WAITING",
+          "ob": {
+            "candle_date": "03/12/2026",
+            "entry1": 164.4,
+            "entry2": 165.35,
+            "entry3": 166.3,
+            "status": "WAITING"
+          }
+        },
+        {
+          "ticker": "ENKAI",
+          "total_score": 0.0,
+          "close": 80.0,
+          "status": "WAITING",
+          "ob": {
+            "candle_date": "03/12/2026",
+            "entry1": 81.75,
+            "entry2": 82.01,
+            "entry3": 82.28,
+            "status": "WAITING"
+          }
+        },
+        {
+          "ticker": "GARAN",
+          "total_score": -2.0,
+          "close": 140.0,
+          "status": "WAITING",
+          "ob": {
+            "candle_date": "03/12/2026",
+            "entry1": 144.0,
+            "entry2": 145.05,
+            "entry3": 146.1,
+            "status": "WAITING"
+          }
+        },
+        {
+          "ticker": "MGROS",
+          "total_score": -1.0,
+          "close": 404.5,
+          "status": "WAITING",
+          "ob": {
+            "candle_date": "03/12/2026",
+            "entry1": 424.0,
+            "entry2": 426.12,
+            "entry3": 428.25,
+            "status": "WAITING"
+          }
+        },
+        {
+          "ticker": "SAHOL",
+          "total_score": 0.5,
+          "close": 77.3,
+          "status": "WAITING",
+          "ob": {
+            "candle_date": "03/12/2026",
+            "entry1": 78.55,
+            "entry2": 78.89,
+            "entry3": 79.22,
+            "status": "WAITING"
+          }
+        },
+        {
+          "ticker": "SASA",
+          "total_score": 3.0,
+          "close": 1.37,
+          "status": "WAITING",
+          "ob": {
+            "candle_date": "03/12/2026",
+            "entry1": 1.48,
+            "entry2": 1.49,
+            "entry3": 1.5,
+            "status": "WAITING"
+          }
+        },
+        {
+          "ticker": "TAVHL",
+          "total_score": -0.5,
+          "close": 293.0,
+          "status": "WAITING",
+          "ob": {
+            "candle_date": "03/12/2026",
+            "entry1": 304.25,
+            "entry2": 306.94,
+            "entry3": 309.62,
+            "status": "WAITING"
+          }
+        },
+        {
+          "ticker": "TRMET",
+          "total_score": 0.5,
+          "close": 105.9,
+          "status": "WAITING",
+          "ob": {
+            "candle_date": "03/12/2026",
+            "entry1": 109.1,
+            "entry2": 109.88,
+            "entry3": 110.65,
+            "status": "WAITING"
+          }
+        },
+        {
+          "ticker": "TUPRS",
+          "total_score": -3.0,
+          "close": 326.5,
+          "status": "WAITING",
+          "ob": {
+            "candle_date": "03/12/2026",
+            "entry1": 356.0,
+            "entry2": 358.19,
+            "entry3": 360.38,
+            "status": "WAITING"
+          }
+        },
+        {
+          "ticker": "YKBNK",
+          "total_score": 0.5,
+          "close": 32.72,
+          "status": "WAITING",
+          "ob": {
+            "candle_date": "03/12/2026",
+            "entry1": 33.16,
+            "entry2": 33.37,
+            "entry3": 33.58,
+            "status": "WAITING"
+          }
+        },
+        {
+          "ticker": "BIMAS",
+          "total_score": -0.5,
+          "close": 365.75,
           "status": "WAITING",
           "ob": {
             "candle_date": "02/12/2026",
@@ -371,8 +475,8 @@
         },
         {
           "ticker": "EKGYO",
-          "total_score": 0.0,
-          "close": 15.86,
+          "total_score": 1.5,
+          "close": 15.41,
           "status": "WAITING",
           "ob": {
             "candle_date": "02/12/2026",
@@ -385,7 +489,7 @@
         {
           "ticker": "KCHOL",
           "total_score": 0.0,
-          "close": 191.0,
+          "close": 187.0,
           "status": "WAITING",
           "ob": {
             "candle_date": "02/12/2026",
@@ -397,8 +501,8 @@
         },
         {
           "ticker": "TCELL",
-          "total_score": 0.5,
-          "close": 88.75,
+          "total_score": 0.0,
+          "close": 86.5,
           "status": "WAITING",
           "ob": {
             "candle_date": "02/12/2026",
@@ -411,7 +515,7 @@
         {
           "ticker": "TOASO",
           "total_score": 0.5,
-          "close": 248.0,
+          "close": 241.7,
           "status": "WAITING",
           "ob": {
             "candle_date": "02/12/2026",
@@ -423,8 +527,8 @@
         },
         {
           "ticker": "TTKOM",
-          "total_score": 0.5,
-          "close": 46.1,
+          "total_score": -0.5,
+          "close": 44.86,
           "status": "WAITING",
           "ob": {
             "candle_date": "02/12/2026",
@@ -437,7 +541,7 @@
         {
           "ticker": "EREGL",
           "total_score": 0.0,
-          "close": 30.3,
+          "close": 30.16,
           "status": "WAITING",
           "ob": {
             "candle_date": "01/12/2026",
@@ -449,8 +553,8 @@
         },
         {
           "ticker": "AEFES",
-          "total_score": 0.5,
-          "close": 15.24,
+          "total_score": -0.5,
+          "close": 15.17,
           "status": "WAITING",
           "ob": {
             "candle_date": "30/11/2026",
@@ -461,22 +565,9 @@
           }
         },
         {
-          "ticker": "AKBNK",
-          "total_score": 4.0,
-          "close": 60.7,
-          "status": "ACTIVE",
-          "ob": {
-            "candle_date": "30/11/2026",
-            "entry1": 59.95,
-            "entry2": 60.68,
-            "entry3": 61.4,
-            "status": "ACTIVE"
-          }
-        },
-        {
           "ticker": "PETKM",
-          "total_score": -0.5,
-          "close": 15.38,
+          "total_score": -3.0,
+          "close": 14.8,
           "status": "WAITING",
           "ob": {
             "candle_date": "30/11/2026",
@@ -487,22 +578,9 @@
           }
         },
         {
-          "ticker": "YKBNK",
-          "total_score": 1.5,
-          "close": 32.94,
-          "status": "WAITING",
-          "ob": {
-            "candle_date": "30/11/2026",
-            "entry1": 33.04,
-            "entry2": 33.48,
-            "entry3": 33.93,
-            "status": "WAITING"
-          }
-        },
-        {
           "ticker": "VAKBN",
           "total_score": 0.5,
-          "close": 30.64,
+          "close": 30.32,
           "status": "WAITING",
           "ob": {
             "candle_date": "27/11/2026",
@@ -515,7 +593,7 @@
         {
           "ticker": "PGSUS",
           "total_score": -0.5,
-          "close": 150.2,
+          "close": 151.3,
           "status": "WAITING",
           "ob": {
             "candle_date": "25/11/2026",
@@ -527,8 +605,8 @@
         },
         {
           "ticker": "FROTO",
-          "total_score": -0.5,
-          "close": 68.85,
+          "total_score": -3.0,
+          "close": 66.35,
           "status": "WAITING",
           "ob": {
             "candle_date": "24/11/2026",
@@ -539,22 +617,9 @@
           }
         },
         {
-          "ticker": "GARAN",
-          "total_score": -0.5,
-          "close": 143.0,
-          "status": "WAITING",
-          "ob": {
-            "candle_date": "24/11/2026",
-            "entry1": 148.0,
-            "entry2": 149.43,
-            "entry3": 150.85,
-            "status": "WAITING"
-          }
-        },
-        {
           "ticker": "KRDMD",
-          "total_score": -0.5,
-          "close": 36.86,
+          "total_score": 0.0,
+          "close": 35.76,
           "status": "WAITING",
           "ob": {
             "candle_date": "23/11/2026",
@@ -567,7 +632,7 @@
         {
           "ticker": "THYAO",
           "total_score": -0.5,
-          "close": 317.25,
+          "close": 319.0,
           "status": "WAITING",
           "ob": {
             "candle_date": "23/11/2026",
@@ -580,7 +645,7 @@
         {
           "ticker": "ISCTR",
           "total_score": -0.5,
-          "close": 12.04,
+          "close": 11.96,
           "status": "WAITING",
           "ob": {
             "candle_date": "20/11/2026",
@@ -591,22 +656,9 @@
           }
         },
         {
-          "ticker": "TRMET",
-          "total_score": 0.5,
-          "close": 107.0,
-          "status": "WAITING",
-          "ob": {
-            "candle_date": "20/11/2026",
-            "entry1": 111.9,
-            "entry2": 112.68,
-            "entry3": 113.45,
-            "status": "WAITING"
-          }
-        },
-        {
           "ticker": "ASELS",
-          "total_score": -0.5,
-          "close": 333.75,
+          "total_score": -2.0,
+          "close": 329.25,
           "status": "WAITING",
           "ob": {
             "candle_date": "19/11/2026",
@@ -617,22 +669,9 @@
           }
         },
         {
-          "ticker": "ENKAI",
-          "total_score": -0.5,
-          "close": 81.5,
-          "status": "WAITING",
-          "ob": {
-            "candle_date": "17/11/2026",
-            "entry1": 83.95,
-            "entry2": 84.48,
-            "entry3": 85.0,
-            "status": "WAITING"
-          }
-        },
-        {
           "ticker": "GUBRF",
           "total_score": 0.5,
-          "close": 286.0,
+          "close": 288.0,
           "status": "WAITING",
           "ob": {
             "candle_date": "17/11/2026",
@@ -643,80 +682,15 @@
           }
         },
         {
-          "ticker": "SASA",
-          "total_score": -1.0,
-          "close": 1.47,
-          "status": "WAITING",
-          "ob": {
-            "candle_date": "17/11/2026",
-            "entry1": 1.63,
-            "entry2": 1.64,
-            "entry3": 1.66,
-            "status": "WAITING"
-          }
-        },
-        {
-          "ticker": "MGROS",
-          "total_score": -0.5,
-          "close": 418.0,
-          "status": "WAITING",
-          "ob": {
-            "candle_date": "16/11/2026",
-            "entry1": 480.25,
-            "entry2": 482.81,
-            "entry3": 485.38,
-            "status": "WAITING"
-          }
-        },
-        {
           "ticker": "SISE",
-          "total_score": -0.5,
-          "close": 32.0,
+          "total_score": -2.0,
+          "close": 31.42,
           "status": "WAITING",
           "ob": {
             "candle_date": "16/11/2026",
             "entry1": 36.38,
             "entry2": 36.58,
             "entry3": 36.77,
-            "status": "WAITING"
-          }
-        },
-        {
-          "ticker": "SAHOL",
-          "total_score": -0.5,
-          "close": 78.45,
-          "status": "WAITING",
-          "ob": {
-            "candle_date": "10/11/2026",
-            "entry1": 88.45,
-            "entry2": 89.04,
-            "entry3": 89.62,
-            "status": "WAITING"
-          }
-        },
-        {
-          "ticker": "TUPRS",
-          "total_score": 1.5,
-          "close": 352.25,
-          "status": "ACTIVE",
-          "ob": {
-            "candle_date": "05/11/2026",
-            "entry1": 352.0,
-            "entry2": 355.75,
-            "entry3": 359.5,
-            "status": "ACTIVE"
-          }
-        },
-        {
-          "ticker": "ASTOR",
-          "total_score": -0.5,
-          "close": 162.5,
-          "status": "WAITING",
-          "ob": {
-            "candle_date": "21/10/2026",
-            "entry1": 172.9,
-            "entry2": 176.35,
-            "entry3": 179.8,
             "status": "WAITING"
           }
         },
@@ -742,20 +716,20 @@
       "id": 1,
       "ticker": "AEFES",
       "name": "Anadolu Efes Biracılık ve Malt Sanayi A.Ş.",
-      "close": 15.24,
-      "open": 15.46,
-      "high": 15.56,
-      "low": 15.09,
+      "close": 15.17,
+      "open": 15.29,
+      "high": 15.4,
+      "low": 15.08,
       "wema_bands": {
-        "mid": 16.14,
-        "upper_green": 15.33,
-        "lower_red": 16.94
+        "mid": 16.02,
+        "upper_green": 15.22,
+        "lower_red": 16.82
       },
       "scores": {
-        "total_score": 0.5,
+        "total_score": -0.5,
         "rsi_score": 0,
         "pivot_score": 0,
-        "order_block_score": 0.5
+        "order_block_score": -0.5
       },
       "order_block": {
         "bullish": {
@@ -774,20 +748,20 @@
         }
       },
       "rsi": {
-        "value": 40.14,
+        "value": 39.5,
         "divergence": "NONE"
       },
       "pivots": {
-        "daily": 15.44,
+        "daily": 15.3,
         "weekly": 15.37,
         "monthly": 15.54,
         "daily_levels": {
-          "r1": 15.81,
-          "r2": 16.05,
-          "r3": 16.42,
-          "s1": 15.2,
+          "r1": 15.5,
+          "r2": 15.77,
+          "r3": 15.97,
+          "s1": 15.03,
           "s2": 14.83,
-          "s3": 14.59
+          "s3": 14.56
         },
         "weekly_levels": {
           "r1": 16.19,
@@ -807,35 +781,35 @@
         }
       },
       "ema": {
-        "EMA_5": 15.31,
-        "EMA_8": 15.41,
-        "EMA_13": 15.6,
-        "EMA_21": 15.89,
-        "EMA_34": 16.33,
-        "EMA_55": 16.92,
-        "EMA_89": 17.57,
-        "EMA_144": 18.01,
-        "EMA_233": 18.1
+        "EMA_5": 15.26,
+        "EMA_8": 15.35,
+        "EMA_13": 15.54,
+        "EMA_21": 15.83,
+        "EMA_34": 16.26,
+        "EMA_55": 16.86,
+        "EMA_89": 17.52,
+        "EMA_144": 17.97,
+        "EMA_233": 18.07
       }
     },
     {
       "id": 2,
       "ticker": "AKBNK",
       "name": "Akbank T.A.Ş.",
-      "close": 60.7,
-      "open": 59.6,
-      "high": 61.0,
-      "low": 59.15,
+      "close": 59.2,
+      "open": 60.95,
+      "high": 61.2,
+      "low": 59.2,
       "wema_bands": {
-        "mid": 65.5,
-        "upper_green": 62.22,
-        "lower_red": 68.77
+        "mid": 65.19,
+        "upper_green": 61.93,
+        "lower_red": 68.45
       },
       "scores": {
-        "total_score": 4.0,
-        "rsi_score": 1,
+        "total_score": 2.5,
+        "rsi_score": 3,
         "pivot_score": 0,
-        "order_block_score": 3.0
+        "order_block_score": -0.5
       },
       "order_block": {
         "bullish": {
@@ -843,30 +817,30 @@
           "entry1": 58.95,
           "entry2": 58.64,
           "entry3": 58.33,
-          "status": "WAITING"
+          "status": "ACTIVE"
         },
         "bearish": {
-          "candle_date": "30/11/2026",
-          "entry1": 59.95,
-          "entry2": 60.68,
-          "entry3": 61.4,
-          "status": "ACTIVE"
+          "candle_date": "03/12/2026",
+          "entry1": 61.0,
+          "entry2": 61.46,
+          "entry3": 61.92,
+          "status": "WAITING"
         }
       },
       "rsi": {
-        "value": 34.83,
-        "divergence": "NONE"
+        "value": 31.26,
+        "divergence": "BULLISH"
       },
       "pivots": {
-        "daily": 59.58,
+        "daily": 60.28,
         "weekly": 61.13,
         "monthly": 62.78,
         "daily_levels": {
-          "r1": 60.22,
-          "r2": 60.83,
-          "r3": 61.47,
-          "s1": 58.97,
-          "s2": 58.33,
+          "r1": 61.42,
+          "r2": 62.13,
+          "r3": 63.27,
+          "s1": 59.57,
+          "s2": 58.43,
           "s3": 57.72
         },
         "weekly_levels": {
@@ -887,35 +861,35 @@
         }
       },
       "ema": {
-        "EMA_5": 60.62,
-        "EMA_8": 61.51,
-        "EMA_13": 62.8,
-        "EMA_21": 64.06,
-        "EMA_34": 65.24,
-        "EMA_55": 66.42,
-        "EMA_89": 67.65,
-        "EMA_144": 68.77,
-        "EMA_233": 69.06
+        "EMA_5": 60.15,
+        "EMA_8": 61.0,
+        "EMA_13": 62.28,
+        "EMA_21": 63.62,
+        "EMA_34": 64.9,
+        "EMA_55": 66.16,
+        "EMA_89": 67.46,
+        "EMA_144": 68.64,
+        "EMA_233": 68.98
       }
     },
     {
       "id": 3,
       "ticker": "ASELS",
       "name": "Aselsan Elektronik Sanayi ve Ticaret A.Ş.",
-      "close": 333.75,
-      "open": 342.25,
-      "high": 344.0,
-      "low": 333.5,
+      "close": 329.25,
+      "open": 334.75,
+      "high": 340.25,
+      "low": 328.75,
       "wema_bands": {
-        "mid": 339.45,
-        "upper_green": 322.47,
-        "lower_red": 356.42
+        "mid": 338.87,
+        "upper_green": 321.92,
+        "lower_red": 355.81
       },
       "scores": {
-        "total_score": -0.5,
+        "total_score": -2.0,
         "rsi_score": 0,
         "pivot_score": 0,
-        "order_block_score": -0.5
+        "order_block_score": -2.0
       },
       "order_block": {
         "bullish": {
@@ -934,20 +908,20 @@
         }
       },
       "rsi": {
-        "value": 48.33,
+        "value": 45.91,
         "divergence": "NONE"
       },
       "pivots": {
-        "daily": 336.75,
+        "daily": 337.08,
         "weekly": 326.17,
         "monthly": 334.42,
         "daily_levels": {
-          "r1": 342.5,
-          "r2": 347.5,
-          "r3": 353.25,
-          "s1": 331.75,
-          "s2": 326.0,
-          "s3": 321.0
+          "r1": 340.67,
+          "r2": 347.58,
+          "r3": 351.17,
+          "s1": 330.17,
+          "s2": 326.58,
+          "s3": 319.67
         },
         "weekly_levels": {
           "r1": 341.33,
@@ -967,35 +941,35 @@
         }
       },
       "ema": {
-        "EMA_5": 331.45,
-        "EMA_8": 330.81,
-        "EMA_13": 331.81,
-        "EMA_21": 334.44,
-        "EMA_34": 339.11,
-        "EMA_55": 345.76,
-        "EMA_89": 351.76,
-        "EMA_144": 349.85,
-        "EMA_233": 331.17
+        "EMA_5": 330.72,
+        "EMA_8": 330.46,
+        "EMA_13": 331.45,
+        "EMA_21": 333.97,
+        "EMA_34": 338.55,
+        "EMA_55": 345.17,
+        "EMA_89": 351.26,
+        "EMA_144": 349.57,
+        "EMA_233": 331.15
       }
     },
     {
       "id": 4,
       "ticker": "ASTOR",
       "name": "Astor Enerji A.Ş.",
-      "close": 162.5,
-      "open": 162.0,
-      "high": 164.4,
-      "low": 160.6,
+      "close": 159.6,
+      "open": 165.0,
+      "high": 169.7,
+      "low": 159.0,
       "wema_bands": {
-        "mid": 171.63,
-        "upper_green": 163.05,
-        "lower_red": 180.21
+        "mid": 167.95,
+        "upper_green": 159.56,
+        "lower_red": 176.35
       },
       "scores": {
-        "total_score": -0.5,
+        "total_score": 0.5,
         "rsi_score": 0,
         "pivot_score": 0,
-        "order_block_score": -0.5
+        "order_block_score": 0.5
       },
       "order_block": {
         "bullish": {
@@ -1006,28 +980,28 @@
           "status": "ACTIVE"
         },
         "bearish": {
-          "candle_date": "21/10/2026",
-          "entry1": 172.9,
-          "entry2": 176.35,
-          "entry3": 179.8,
+          "candle_date": "03/12/2026",
+          "entry1": 164.4,
+          "entry2": 165.35,
+          "entry3": 166.3,
           "status": "WAITING"
         }
       },
       "rsi": {
-        "value": 49.63,
+        "value": 48.05,
         "divergence": "NONE"
       },
       "pivots": {
-        "daily": 161.43,
+        "daily": 162.5,
         "weekly": 152.7,
         "monthly": 156.97,
         "daily_levels": {
-          "r1": 168.47,
-          "r2": 174.93,
-          "r3": 181.97,
-          "s1": 154.97,
-          "s2": 147.93,
-          "s3": 141.47
+          "r1": 164.4,
+          "r2": 166.3,
+          "r3": 168.2,
+          "s1": 160.6,
+          "s2": 158.7,
+          "s3": 156.8
         },
         "weekly_levels": {
           "r1": 169.1,
@@ -1047,35 +1021,35 @@
         }
       },
       "ema": {
-        "EMA_5": 158.55,
-        "EMA_8": 157.1,
-        "EMA_13": 156.82,
-        "EMA_21": 159.38,
-        "EMA_34": 168.76,
-        "EMA_55": 187.15,
-        "EMA_89": 208.4,
-        "EMA_144": 219.91,
-        "EMA_233": 214.29
+        "EMA_5": 158.9,
+        "EMA_8": 157.66,
+        "EMA_13": 157.21,
+        "EMA_21": 159.4,
+        "EMA_34": 168.23,
+        "EMA_55": 186.17,
+        "EMA_89": 207.32,
+        "EMA_144": 219.08,
+        "EMA_233": 213.82
       }
     },
     {
       "id": 5,
       "ticker": "BIMAS",
       "name": "BİM Birleşik Mağazalar A.Ş.",
-      "close": 370.0,
-      "open": 371.5,
-      "high": 376.25,
-      "low": 369.25,
+      "close": 365.75,
+      "open": 371.25,
+      "high": 374.25,
+      "low": 365.5,
       "wema_bands": {
-        "mid": 377.98,
-        "upper_green": 359.08,
-        "lower_red": 396.88
+        "mid": 377.19,
+        "upper_green": 358.33,
+        "lower_red": 396.05
       },
       "scores": {
-        "total_score": 0.5,
+        "total_score": -0.5,
         "rsi_score": 0,
         "pivot_score": 0,
-        "order_block_score": 0.5
+        "order_block_score": -0.5
       },
       "order_block": {
         "bullish": {
@@ -1083,7 +1057,7 @@
           "entry1": 358.25,
           "entry2": 356.19,
           "entry3": 354.12,
-          "status": "WAITING"
+          "status": "ACTIVE"
         },
         "bearish": {
           "candle_date": "02/12/2026",
@@ -1094,20 +1068,20 @@
         }
       },
       "rsi": {
-        "value": 44.64,
+        "value": 41.87,
         "divergence": "NONE"
       },
       "pivots": {
-        "daily": 373.5,
+        "daily": 371.83,
         "weekly": 369.42,
         "monthly": 374.0,
         "daily_levels": {
-          "r1": 376.75,
-          "r2": 382.0,
-          "r3": 385.25,
-          "s1": 368.25,
-          "s2": 365.0,
-          "s3": 359.75
+          "r1": 374.42,
+          "r2": 378.83,
+          "r3": 381.42,
+          "s1": 367.42,
+          "s2": 364.83,
+          "s3": 360.42
         },
         "weekly_levels": {
           "r1": 380.58,
@@ -1127,14 +1101,14 @@
         }
       },
       "ema": {
-        "EMA_5": 369.88,
-        "EMA_8": 370.72,
-        "EMA_13": 372.45,
-        "EMA_21": 374.94,
-        "EMA_34": 379.1,
-        "EMA_55": 383.91,
-        "EMA_89": 385.84,
-        "EMA_144": 380.47,
+        "EMA_5": 368.5,
+        "EMA_8": 369.61,
+        "EMA_13": 371.49,
+        "EMA_21": 374.1,
+        "EMA_34": 378.33,
+        "EMA_55": 383.27,
+        "EMA_89": 385.39,
+        "EMA_144": 380.27,
         "EMA_233": 365.15
       }
     },
@@ -1142,29 +1116,23 @@
       "id": 6,
       "ticker": "EKGYO",
       "name": "Emlak Konut Gayrimenkul Yatırım Ortaklığı A.Ş.",
-      "close": 15.86,
-      "open": 16.23,
-      "high": 16.25,
-      "low": 15.7,
+      "close": 15.41,
+      "open": 15.98,
+      "high": 15.98,
+      "low": 15.41,
       "wema_bands": {
-        "mid": 17.7,
-        "upper_green": 16.82,
-        "lower_red": 18.59
+        "mid": 17.57,
+        "upper_green": 16.69,
+        "lower_red": 18.45
       },
       "scores": {
-        "total_score": 0.0,
-        "rsi_score": 3,
-        "pivot_score": 0,
-        "order_block_score": -3.0
+        "total_score": 1.5,
+        "rsi_score": 1,
+        "pivot_score": 0.5,
+        "order_block_score": 0.0
       },
       "order_block": {
-        "bullish": {
-          "candle_date": "02/11/2026",
-          "entry1": 16.11,
-          "entry2": 15.89,
-          "entry3": 15.67,
-          "status": "ACTIVE"
-        },
+        "bullish": null,
         "bearish": {
           "candle_date": "02/12/2026",
           "entry1": 16.42,
@@ -1174,20 +1142,20 @@
         }
       },
       "rsi": {
-        "value": 32.75,
-        "divergence": "BULLISH"
+        "value": 29.74,
+        "divergence": "NONE"
       },
       "pivots": {
-        "daily": 16.26,
+        "daily": 15.94,
         "weekly": 16.71,
         "monthly": 16.94,
         "daily_levels": {
-          "r1": 16.39,
-          "r2": 16.55,
-          "r3": 16.68,
-          "s1": 16.1,
-          "s2": 15.97,
-          "s3": 15.81
+          "r1": 16.17,
+          "r2": 16.49,
+          "r3": 16.72,
+          "s1": 15.62,
+          "s2": 15.39,
+          "s3": 15.07
         },
         "weekly_levels": {
           "r1": 17.61,
@@ -1207,34 +1175,34 @@
         }
       },
       "ema": {
-        "EMA_5": 16.26,
-        "EMA_8": 16.53,
-        "EMA_13": 16.86,
-        "EMA_21": 17.2,
-        "EMA_34": 17.59,
-        "EMA_55": 18.04,
-        "EMA_89": 18.54,
-        "EMA_144": 19.03,
-        "EMA_233": 19.21
+        "EMA_5": 15.98,
+        "EMA_8": 16.28,
+        "EMA_13": 16.65,
+        "EMA_21": 17.04,
+        "EMA_34": 17.46,
+        "EMA_55": 17.94,
+        "EMA_89": 18.47,
+        "EMA_144": 18.98,
+        "EMA_233": 19.18
       }
     },
     {
       "id": 7,
       "ticker": "ENKAI",
       "name": "Enka İnşaat ve Sanayi A.Ş.",
-      "close": 81.5,
-      "open": 81.35,
-      "high": 81.75,
-      "low": 80.7,
+      "close": 80.0,
+      "open": 81.6,
+      "high": 81.8,
+      "low": 79.5,
       "wema_bands": {
-        "mid": 80.3,
-        "upper_green": 76.29,
-        "lower_red": 84.32
+        "mid": 80.24,
+        "upper_green": 76.23,
+        "lower_red": 84.25
       },
       "scores": {
-        "total_score": -0.5,
+        "total_score": 0.0,
         "rsi_score": 0,
-        "pivot_score": -1.0,
+        "pivot_score": -0.5,
         "order_block_score": 0.5
       },
       "order_block": {
@@ -1246,28 +1214,28 @@
           "status": "WAITING"
         },
         "bearish": {
-          "candle_date": "17/11/2026",
-          "entry1": 83.95,
-          "entry2": 84.48,
-          "entry3": 85.0,
+          "candle_date": "03/12/2026",
+          "entry1": 81.75,
+          "entry2": 82.01,
+          "entry3": 82.28,
           "status": "WAITING"
         }
       },
       "rsi": {
-        "value": 56.54,
+        "value": 51.39,
         "divergence": "NONE"
       },
       "pivots": {
-        "daily": 80.73,
+        "daily": 81.32,
         "weekly": 77.3,
         "monthly": 79.25,
         "daily_levels": {
-          "r1": 83.07,
-          "r2": 84.48,
-          "r3": 86.82,
-          "s1": 79.32,
-          "s2": 76.98,
-          "s3": 75.57
+          "r1": 81.93,
+          "r2": 82.37,
+          "r3": 82.98,
+          "s1": 80.88,
+          "s2": 80.27,
+          "s3": 79.83
         },
         "weekly_levels": {
           "r1": 79.4,
@@ -1287,29 +1255,29 @@
         }
       },
       "ema": {
-        "EMA_5": 79.84,
-        "EMA_8": 79.36,
-        "EMA_13": 79.23,
-        "EMA_21": 79.35,
+        "EMA_5": 79.89,
+        "EMA_8": 79.5,
+        "EMA_13": 79.34,
+        "EMA_21": 79.41,
         "EMA_34": 79.85,
-        "EMA_55": 81.01,
-        "EMA_89": 82.93,
-        "EMA_144": 84.68,
-        "EMA_233": 84.35
+        "EMA_55": 80.98,
+        "EMA_89": 82.86,
+        "EMA_144": 84.62,
+        "EMA_233": 84.31
       }
     },
     {
       "id": 8,
       "ticker": "EREGL",
       "name": "Ereğli Demir ve Çelik Fabrikaları T.A.Ş.",
-      "close": 30.3,
-      "open": 30.64,
-      "high": 30.72,
-      "low": 30.22,
+      "close": 30.16,
+      "open": 30.42,
+      "high": 30.74,
+      "low": 30.1,
       "wema_bands": {
-        "mid": 32.38,
-        "upper_green": 30.76,
-        "lower_red": 34.0
+        "mid": 32.28,
+        "upper_green": 30.67,
+        "lower_red": 33.9
       },
       "scores": {
         "total_score": 0.0,
@@ -1328,20 +1296,20 @@
         }
       },
       "rsi": {
-        "value": 43.89,
+        "value": 43.35,
         "divergence": "NONE"
       },
       "pivots": {
-        "daily": 30.79,
+        "daily": 30.41,
         "weekly": 30.01,
         "monthly": 31.65,
         "daily_levels": {
-          "r1": 31.23,
-          "r2": 31.85,
-          "r3": 32.29,
-          "s1": 30.17,
-          "s2": 29.73,
-          "s3": 29.11
+          "r1": 30.61,
+          "r2": 30.91,
+          "r3": 31.11,
+          "s1": 30.11,
+          "s2": 29.91,
+          "s3": 29.61
         },
         "weekly_levels": {
           "r1": 31.41,
@@ -1361,35 +1329,35 @@
         }
       },
       "ema": {
-        "EMA_5": 30.65,
-        "EMA_8": 30.66,
-        "EMA_13": 30.83,
-        "EMA_21": 31.28,
-        "EMA_34": 32.16,
-        "EMA_55": 33.4,
-        "EMA_89": 34.54,
-        "EMA_144": 34.83,
-        "EMA_233": 33.94
+        "EMA_5": 30.48,
+        "EMA_8": 30.55,
+        "EMA_13": 30.73,
+        "EMA_21": 31.18,
+        "EMA_34": 32.04,
+        "EMA_55": 33.28,
+        "EMA_89": 34.44,
+        "EMA_144": 34.76,
+        "EMA_233": 33.9
       }
     },
     {
       "id": 9,
       "ticker": "FROTO",
       "name": "Ford Otomotiv Sanayi A.Ş.",
-      "close": 68.85,
-      "open": 70.0,
-      "high": 70.05,
-      "low": 68.65,
+      "close": 66.35,
+      "open": 69.05,
+      "high": 69.2,
+      "low": 66.35,
       "wema_bands": {
-        "mid": 70.48,
-        "upper_green": 66.96,
-        "lower_red": 74.01
+        "mid": 70.06,
+        "upper_green": 66.56,
+        "lower_red": 73.57
       },
       "scores": {
-        "total_score": -0.5,
+        "total_score": -3.0,
         "rsi_score": 0,
         "pivot_score": 0,
-        "order_block_score": -0.5
+        "order_block_score": -3.0
       },
       "order_block": {
         "bullish": {
@@ -1408,20 +1376,20 @@
         }
       },
       "rsi": {
-        "value": 46.14,
+        "value": 40.79,
         "divergence": "NONE"
       },
       "pivots": {
-        "daily": 70.08,
+        "daily": 69.18,
         "weekly": 68.35,
         "monthly": 69.88,
         "daily_levels": {
-          "r1": 71.52,
-          "r2": 72.63,
-          "r3": 74.07,
-          "s1": 68.97,
-          "s2": 67.53,
-          "s3": 66.42
+          "r1": 69.72,
+          "r2": 70.58,
+          "r3": 71.12,
+          "s1": 68.32,
+          "s2": 67.78,
+          "s3": 66.92
         },
         "weekly_levels": {
           "r1": 72.1,
@@ -1441,35 +1409,35 @@
         }
       },
       "ema": {
-        "EMA_5": 68.96,
-        "EMA_8": 69.16,
-        "EMA_13": 69.56,
-        "EMA_21": 70.01,
-        "EMA_34": 70.74,
-        "EMA_55": 72.22,
-        "EMA_89": 75.02,
-        "EMA_144": 79.31,
-        "EMA_233": 84.12
+        "EMA_5": 68.09,
+        "EMA_8": 68.53,
+        "EMA_13": 69.1,
+        "EMA_21": 69.67,
+        "EMA_34": 70.49,
+        "EMA_55": 72.01,
+        "EMA_89": 74.83,
+        "EMA_144": 79.13,
+        "EMA_233": 83.97
       }
     },
     {
       "id": 10,
       "ticker": "GARAN",
       "name": "Türkiye Garanti Bankası A.Ş.",
-      "close": 143.0,
-      "open": 141.0,
-      "high": 144.0,
-      "low": 139.8,
+      "close": 140.0,
+      "open": 143.7,
+      "high": 143.7,
+      "low": 140.0,
       "wema_bands": {
-        "mid": 139.47,
-        "upper_green": 132.49,
-        "lower_red": 146.44
+        "mid": 139.43,
+        "upper_green": 132.46,
+        "lower_red": 146.4
       },
       "scores": {
-        "total_score": -0.5,
+        "total_score": -2.0,
         "rsi_score": 0,
         "pivot_score": 0,
-        "order_block_score": -0.5
+        "order_block_score": -2.0
       },
       "order_block": {
         "bullish": {
@@ -1477,31 +1445,31 @@
           "entry1": 140.0,
           "entry2": 139.3,
           "entry3": 138.6,
-          "status": "WAITING"
+          "status": "ACTIVE"
         },
         "bearish": {
-          "candle_date": "24/11/2026",
-          "entry1": 148.0,
-          "entry2": 149.43,
-          "entry3": 150.85,
+          "candle_date": "03/12/2026",
+          "entry1": 144.0,
+          "entry2": 145.05,
+          "entry3": 146.1,
           "status": "WAITING"
         }
       },
       "rsi": {
-        "value": 53.29,
+        "value": 48.43,
         "divergence": "NONE"
       },
       "pivots": {
-        "daily": 141.2,
+        "daily": 142.27,
         "weekly": 140.17,
         "monthly": 140.5,
         "daily_levels": {
-          "r1": 142.4,
-          "r2": 144.0,
-          "r3": 145.2,
-          "s1": 139.6,
-          "s2": 138.4,
-          "s3": 136.8
+          "r1": 144.73,
+          "r2": 146.47,
+          "r3": 148.93,
+          "s1": 140.53,
+          "s2": 138.07,
+          "s3": 136.33
         },
         "weekly_levels": {
           "r1": 146.33,
@@ -1521,29 +1489,29 @@
         }
       },
       "ema": {
-        "EMA_5": 141.4,
-        "EMA_8": 141.8,
-        "EMA_13": 142.28,
-        "EMA_21": 141.79,
-        "EMA_34": 140.11,
-        "EMA_55": 137.93,
-        "EMA_89": 136.18,
-        "EMA_144": 135.41,
-        "EMA_233": 134.73
+        "EMA_5": 140.93,
+        "EMA_8": 141.4,
+        "EMA_13": 141.95,
+        "EMA_21": 141.63,
+        "EMA_34": 140.1,
+        "EMA_55": 138.0,
+        "EMA_89": 136.27,
+        "EMA_144": 135.47,
+        "EMA_233": 134.78
       }
     },
     {
       "id": 11,
       "ticker": "GUBRF",
       "name": "Gübre Fabrikaları T.A.Ş.",
-      "close": 286.0,
-      "open": 287.0,
-      "high": 295.5,
-      "low": 285.0,
+      "close": 288.0,
+      "open": 289.5,
+      "high": 290.0,
+      "low": 283.0,
       "wema_bands": {
-        "mid": 307.35,
-        "upper_green": 291.98,
-        "lower_red": 322.71
+        "mid": 305.44,
+        "upper_green": 290.17,
+        "lower_red": 320.71
       },
       "scores": {
         "total_score": 0.5,
@@ -1568,20 +1536,20 @@
         }
       },
       "rsi": {
-        "value": 45.07,
+        "value": 46.1,
         "divergence": "NONE"
       },
       "pivots": {
-        "daily": 289.58,
+        "daily": 288.83,
         "weekly": 281.0,
         "monthly": 279.02,
         "daily_levels": {
-          "r1": 294.92,
-          "r2": 300.33,
-          "r3": 305.67,
-          "s1": 284.17,
-          "s2": 278.83,
-          "s3": 273.42
+          "r1": 292.67,
+          "r2": 299.33,
+          "r3": 303.17,
+          "s1": 282.17,
+          "s2": 278.33,
+          "s3": 271.67
         },
         "weekly_levels": {
           "r1": 297.5,
@@ -1601,29 +1569,29 @@
         }
       },
       "ema": {
-        "EMA_5": 284.05,
-        "EMA_8": 282.4,
-        "EMA_13": 282.61,
-        "EMA_21": 288.89,
-        "EMA_34": 306.02,
-        "EMA_55": 333.41,
-        "EMA_89": 365.4,
-        "EMA_144": 391.24,
-        "EMA_233": 398.01
+        "EMA_5": 285.37,
+        "EMA_8": 283.65,
+        "EMA_13": 283.38,
+        "EMA_21": 288.81,
+        "EMA_34": 304.99,
+        "EMA_55": 331.79,
+        "EMA_89": 363.68,
+        "EMA_144": 389.81,
+        "EMA_233": 397.07
       }
     },
     {
       "id": 12,
       "ticker": "ISCTR",
       "name": "Türkiye İş Bankası A.Ş.",
-      "close": 12.04,
-      "open": 11.94,
-      "high": 12.11,
-      "low": 11.79,
+      "close": 11.96,
+      "open": 12.09,
+      "high": 12.15,
+      "low": 11.86,
       "wema_bands": {
-        "mid": 12.6,
-        "upper_green": 11.97,
-        "lower_red": 13.23
+        "mid": 12.57,
+        "upper_green": 11.94,
+        "lower_red": 13.19
       },
       "scores": {
         "total_score": -0.5,
@@ -1648,20 +1616,20 @@
         }
       },
       "rsi": {
-        "value": 39.7,
+        "value": 38.35,
         "divergence": "NONE"
       },
       "pivots": {
-        "daily": 11.88,
+        "daily": 11.98,
         "weekly": 11.94,
         "monthly": 12.25,
         "daily_levels": {
-          "r1": 12.02,
-          "r2": 12.14,
-          "r3": 12.28,
-          "s1": 11.76,
-          "s2": 11.62,
-          "s3": 11.5
+          "r1": 12.17,
+          "r2": 12.3,
+          "r3": 12.49,
+          "s1": 11.85,
+          "s2": 11.66,
+          "s3": 11.53
         },
         "weekly_levels": {
           "r1": 12.76,
@@ -1682,28 +1650,28 @@
       },
       "ema": {
         "EMA_5": 11.97,
-        "EMA_8": 12.08,
-        "EMA_13": 12.25,
-        "EMA_21": 12.43,
-        "EMA_34": 12.58,
-        "EMA_55": 12.72,
-        "EMA_89": 12.9,
-        "EMA_144": 13.15,
-        "EMA_233": 13.36
+        "EMA_8": 12.05,
+        "EMA_13": 12.21,
+        "EMA_21": 12.39,
+        "EMA_34": 12.54,
+        "EMA_55": 12.69,
+        "EMA_89": 12.88,
+        "EMA_144": 13.14,
+        "EMA_233": 13.35
       }
     },
     {
       "id": 13,
       "ticker": "KCHOL",
       "name": "Koç Holding A.Ş.",
-      "close": 191.0,
-      "open": 193.4,
-      "high": 194.4,
-      "low": 190.8,
+      "close": 187.0,
+      "open": 192.1,
+      "high": 192.5,
+      "low": 186.4,
       "wema_bands": {
-        "mid": 197.6,
-        "upper_green": 187.72,
-        "lower_red": 207.48
+        "mid": 197.02,
+        "upper_green": 187.17,
+        "lower_red": 206.87
       },
       "scores": {
         "total_score": 0.0,
@@ -1722,20 +1690,20 @@
         }
       },
       "rsi": {
-        "value": 43.57,
+        "value": 39.88,
         "divergence": "NONE"
       },
       "pivots": {
-        "daily": 192.67,
+        "daily": 192.07,
         "weekly": 187.77,
         "monthly": 195.67,
         "daily_levels": {
-          "r1": 194.73,
-          "r2": 196.67,
-          "r3": 198.73,
-          "s1": 190.73,
-          "s2": 188.67,
-          "s3": 186.73
+          "r1": 193.33,
+          "r2": 195.67,
+          "r3": 196.93,
+          "s1": 189.73,
+          "s2": 188.47,
+          "s3": 186.13
         },
         "weekly_levels": {
           "r1": 193.83,
@@ -1755,44 +1723,38 @@
         }
       },
       "ema": {
-        "EMA_5": 190.62,
-        "EMA_8": 190.96,
-        "EMA_13": 192.5,
-        "EMA_21": 194.98,
-        "EMA_34": 198.09,
-        "EMA_55": 200.94,
-        "EMA_89": 202.32,
-        "EMA_144": 201.37,
-        "EMA_233": 197.82
+        "EMA_5": 189.41,
+        "EMA_8": 190.08,
+        "EMA_13": 191.71,
+        "EMA_21": 194.25,
+        "EMA_34": 197.46,
+        "EMA_55": 200.45,
+        "EMA_89": 201.98,
+        "EMA_144": 201.18,
+        "EMA_233": 197.72
       }
     },
     {
       "id": 14,
       "ticker": "KRDMD",
       "name": "Kardemir Karabük Demir Çelik Sanayi A.Ş.",
-      "close": 36.86,
-      "open": 37.18,
-      "high": 37.34,
-      "low": 36.52,
+      "close": 35.76,
+      "open": 37.3,
+      "high": 37.3,
+      "low": 35.66,
       "wema_bands": {
-        "mid": 37.99,
-        "upper_green": 36.09,
-        "lower_red": 39.89
+        "mid": 37.85,
+        "upper_green": 35.96,
+        "lower_red": 39.74
       },
       "scores": {
-        "total_score": -0.5,
+        "total_score": 0.0,
         "rsi_score": 0,
         "pivot_score": 0,
-        "order_block_score": -0.5
+        "order_block_score": 0.0
       },
       "order_block": {
-        "bullish": {
-          "candle_date": "01/12/2026",
-          "entry1": 36.24,
-          "entry2": 36.01,
-          "entry3": 35.78,
-          "status": "ACTIVE"
-        },
+        "bullish": null,
         "bearish": {
           "candle_date": "23/11/2026",
           "entry1": 37.66,
@@ -1802,20 +1764,20 @@
         }
       },
       "rsi": {
-        "value": 45.63,
+        "value": 41.51,
         "divergence": "NONE"
       },
       "pivots": {
-        "daily": 37.07,
+        "daily": 36.91,
         "weekly": 36.26,
         "monthly": 37.33,
         "daily_levels": {
-          "r1": 37.93,
-          "r2": 38.53,
-          "r3": 39.39,
+          "r1": 37.29,
+          "r2": 37.73,
+          "r3": 38.11,
           "s1": 36.47,
-          "s2": 35.61,
-          "s3": 35.01
+          "s2": 36.09,
+          "s3": 35.65
         },
         "weekly_levels": {
           "r1": 38.24,
@@ -1835,35 +1797,35 @@
         }
       },
       "ema": {
-        "EMA_5": 36.62,
-        "EMA_8": 36.62,
-        "EMA_13": 36.84,
-        "EMA_21": 37.38,
-        "EMA_34": 38.32,
-        "EMA_55": 39.4,
-        "EMA_89": 39.98,
-        "EMA_144": 39.43,
-        "EMA_233": 37.67
+        "EMA_5": 36.34,
+        "EMA_8": 36.43,
+        "EMA_13": 36.69,
+        "EMA_21": 37.23,
+        "EMA_34": 38.18,
+        "EMA_55": 39.27,
+        "EMA_89": 39.89,
+        "EMA_144": 39.38,
+        "EMA_233": 37.65
       }
     },
     {
       "id": 15,
       "ticker": "MGROS",
       "name": "Migros Ticaret A.Ş.",
-      "close": 418.0,
-      "open": 417.0,
-      "high": 424.0,
-      "low": 415.5,
+      "close": 404.5,
+      "open": 420.0,
+      "high": 424.5,
+      "low": 404.5,
       "wema_bands": {
-        "mid": 432.93,
-        "upper_green": 411.28,
-        "lower_red": 454.57
+        "mid": 430.26,
+        "upper_green": 408.75,
+        "lower_red": 451.77
       },
       "scores": {
-        "total_score": -0.5,
-        "rsi_score": 0,
+        "total_score": -1.0,
+        "rsi_score": 1,
         "pivot_score": 0,
-        "order_block_score": -0.5
+        "order_block_score": -2.0
       },
       "order_block": {
         "bullish": {
@@ -1874,28 +1836,28 @@
           "status": "ACTIVE"
         },
         "bearish": {
-          "candle_date": "16/11/2026",
-          "entry1": 480.25,
-          "entry2": 482.81,
-          "entry3": 485.38,
+          "candle_date": "03/12/2026",
+          "entry1": 424.0,
+          "entry2": 426.12,
+          "entry3": 428.25,
           "status": "WAITING"
         }
       },
       "rsi": {
-        "value": 38.7,
+        "value": 34.22,
         "divergence": "NONE"
       },
       "pivots": {
-        "daily": 415.0,
+        "daily": 419.17,
         "weekly": 414.08,
         "monthly": 431.17,
         "daily_levels": {
-          "r1": 421.0,
-          "r2": 424.5,
-          "r3": 430.5,
-          "s1": 411.5,
-          "s2": 405.5,
-          "s3": 402.0
+          "r1": 422.83,
+          "r2": 427.67,
+          "r3": 431.33,
+          "s1": 414.33,
+          "s2": 410.67,
+          "s3": 405.83
         },
         "weekly_levels": {
           "r1": 434.42,
@@ -1915,35 +1877,35 @@
         }
       },
       "ema": {
-        "EMA_5": 414.96,
-        "EMA_8": 418.37,
-        "EMA_13": 425.55,
-        "EMA_21": 434.99,
-        "EMA_34": 448.6,
-        "EMA_55": 470.16,
-        "EMA_89": 499.75,
-        "EMA_144": 528.47,
-        "EMA_233": 544.54
+        "EMA_5": 411.48,
+        "EMA_8": 415.28,
+        "EMA_13": 422.54,
+        "EMA_21": 432.22,
+        "EMA_34": 446.08,
+        "EMA_55": 467.81,
+        "EMA_89": 497.64,
+        "EMA_144": 526.76,
+        "EMA_233": 543.34
       }
     },
     {
       "id": 16,
       "ticker": "PETKM",
       "name": "Petkim Petrokimya Holding A.Ş.",
-      "close": 15.38,
-      "open": 15.72,
-      "high": 15.88,
-      "low": 15.27,
+      "close": 14.8,
+      "open": 15.4,
+      "high": 15.47,
+      "low": 14.74,
       "wema_bands": {
-        "mid": 17.09,
-        "upper_green": 16.23,
-        "lower_red": 17.94
+        "mid": 16.99,
+        "upper_green": 16.14,
+        "lower_red": 17.84
       },
       "scores": {
-        "total_score": -0.5,
+        "total_score": -3.0,
         "rsi_score": 0,
         "pivot_score": 0,
-        "order_block_score": -0.5
+        "order_block_score": -3.0
       },
       "order_block": {
         "bullish": {
@@ -1962,20 +1924,20 @@
         }
       },
       "rsi": {
-        "value": 39.89,
+        "value": 35.58,
         "divergence": "NONE"
       },
       "pivots": {
-        "daily": 15.5,
+        "daily": 15.51,
         "weekly": 15.3,
         "monthly": 15.9,
         "daily_levels": {
-          "r1": 15.84,
-          "r2": 16.02,
+          "r1": 15.75,
+          "r2": 16.12,
           "r3": 16.36,
-          "s1": 15.32,
-          "s2": 14.98,
-          "s3": 14.8
+          "s1": 15.14,
+          "s2": 14.9,
+          "s3": 14.53
         },
         "weekly_levels": {
           "r1": 16.07,
@@ -1995,29 +1957,29 @@
         }
       },
       "ema": {
-        "EMA_5": 15.37,
-        "EMA_8": 15.39,
-        "EMA_13": 15.56,
-        "EMA_21": 16.0,
-        "EMA_34": 16.73,
-        "EMA_55": 17.62,
-        "EMA_89": 18.46,
-        "EMA_144": 19.02,
-        "EMA_233": 19.22
+        "EMA_5": 15.18,
+        "EMA_8": 15.26,
+        "EMA_13": 15.45,
+        "EMA_21": 15.89,
+        "EMA_34": 16.62,
+        "EMA_55": 17.52,
+        "EMA_89": 18.38,
+        "EMA_144": 18.96,
+        "EMA_233": 19.18
       }
     },
     {
       "id": 17,
       "ticker": "PGSUS",
       "name": "Pegasus Hava Taşımacılığı A.Ş.",
-      "close": 150.2,
-      "open": 151.5,
-      "high": 152.1,
-      "low": 149.2,
+      "close": 151.3,
+      "open": 151.6,
+      "high": 153.2,
+      "low": 150.3,
       "wema_bands": {
-        "mid": 150.62,
-        "upper_green": 143.09,
-        "lower_red": 158.15
+        "mid": 150.74,
+        "upper_green": 143.21,
+        "lower_red": 158.28
       },
       "scores": {
         "total_score": -0.5,
@@ -2042,20 +2004,20 @@
         }
       },
       "rsi": {
-        "value": 53.94,
+        "value": 55.6,
         "divergence": "NONE"
       },
       "pivots": {
-        "daily": 153.17,
+        "daily": 150.5,
         "weekly": 152.53,
         "monthly": 143.67,
         "daily_levels": {
-          "r1": 154.93,
-          "r2": 158.47,
-          "r3": 160.23,
-          "s1": 149.63,
-          "s2": 147.87,
-          "s3": 144.33
+          "r1": 151.8,
+          "r2": 153.4,
+          "r3": 154.7,
+          "s1": 148.9,
+          "s2": 147.6,
+          "s3": 146.0
         },
         "weekly_levels": {
           "r1": 157.57,
@@ -2075,35 +2037,35 @@
         }
       },
       "ema": {
-        "EMA_5": 151.36,
-        "EMA_8": 151.77,
+        "EMA_5": 151.34,
+        "EMA_8": 151.67,
         "EMA_13": 151.27,
-        "EMA_21": 149.21,
-        "EMA_34": 146.83,
-        "EMA_55": 146.27,
-        "EMA_89": 149.13,
-        "EMA_144": 156.31,
-        "EMA_233": 167.67
+        "EMA_21": 149.4,
+        "EMA_34": 147.09,
+        "EMA_55": 146.45,
+        "EMA_89": 149.17,
+        "EMA_144": 156.24,
+        "EMA_233": 167.53
       }
     },
     {
       "id": 18,
       "ticker": "SAHOL",
       "name": "Hacı Ömer Sabancı Holding A.Ş.",
-      "close": 78.45,
-      "open": 77.55,
-      "high": 78.55,
-      "low": 77.2,
+      "close": 77.3,
+      "open": 78.75,
+      "high": 79.0,
+      "low": 77.05,
       "wema_bands": {
-        "mid": 81.25,
-        "upper_green": 77.19,
-        "lower_red": 85.31
+        "mid": 81.01,
+        "upper_green": 76.96,
+        "lower_red": 85.06
       },
       "scores": {
-        "total_score": -0.5,
+        "total_score": 0.5,
         "rsi_score": 0,
         "pivot_score": 0,
-        "order_block_score": -0.5
+        "order_block_score": 0.5
       },
       "order_block": {
         "bullish": {
@@ -2114,28 +2076,28 @@
           "status": "WAITING"
         },
         "bearish": {
-          "candle_date": "10/11/2026",
-          "entry1": 88.45,
-          "entry2": 89.04,
-          "entry3": 89.62,
+          "candle_date": "03/12/2026",
+          "entry1": 78.55,
+          "entry2": 78.89,
+          "entry3": 79.22,
           "status": "WAITING"
         }
       },
       "rsi": {
-        "value": 42.63,
+        "value": 39.94,
         "divergence": "NONE"
       },
       "pivots": {
-        "daily": 78.02,
+        "daily": 78.07,
         "weekly": 76.17,
         "monthly": 79.15,
         "daily_levels": {
-          "r1": 79.93,
-          "r2": 81.92,
-          "r3": 83.83,
-          "s1": 76.03,
-          "s2": 74.12,
-          "s3": 72.13
+          "r1": 78.93,
+          "r2": 79.42,
+          "r3": 80.28,
+          "s1": 77.58,
+          "s2": 76.72,
+          "s3": 76.23
         },
         "weekly_levels": {
           "r1": 79.03,
@@ -2155,67 +2117,61 @@
         }
       },
       "ema": {
-        "EMA_5": 77.19,
-        "EMA_8": 77.44,
-        "EMA_13": 78.47,
-        "EMA_21": 80.02,
-        "EMA_34": 81.88,
-        "EMA_55": 83.92,
-        "EMA_89": 86.04,
-        "EMA_144": 87.96,
-        "EMA_233": 89.17
+        "EMA_5": 77.23,
+        "EMA_8": 77.41,
+        "EMA_13": 78.3,
+        "EMA_21": 79.77,
+        "EMA_34": 81.62,
+        "EMA_55": 83.68,
+        "EMA_89": 85.85,
+        "EMA_144": 87.82,
+        "EMA_233": 89.07
       }
     },
     {
       "id": 19,
       "ticker": "SASA",
       "name": "Sasa Polyester Sanayi A.Ş.",
-      "close": 1.47,
-      "open": 1.46,
-      "high": 1.48,
-      "low": 1.45,
+      "close": 1.37,
+      "open": 1.39,
+      "high": 1.41,
+      "low": 1.36,
       "wema_bands": {
-        "mid": 1.6,
-        "upper_green": 1.52,
-        "lower_red": 1.69
+        "mid": 1.59,
+        "upper_green": 1.51,
+        "lower_red": 1.67
       },
       "scores": {
-        "total_score": -1.0,
-        "rsi_score": 0,
-        "pivot_score": -0.5,
-        "order_block_score": -0.5
+        "total_score": 3.0,
+        "rsi_score": 3,
+        "pivot_score": 0,
+        "order_block_score": 0.0
       },
       "order_block": {
-        "bullish": {
-          "candle_date": "01/12/2026",
-          "entry1": 1.43,
-          "entry2": 1.42,
-          "entry3": 1.41,
-          "status": "ACTIVE"
-        },
+        "bullish": null,
         "bearish": {
-          "candle_date": "17/11/2026",
-          "entry1": 1.63,
-          "entry2": 1.64,
-          "entry3": 1.66,
+          "candle_date": "03/12/2026",
+          "entry1": 1.48,
+          "entry2": 1.49,
+          "entry3": 1.5,
           "status": "WAITING"
         }
       },
       "rsi": {
-        "value": 36.76,
-        "divergence": "NONE"
+        "value": 30.62,
+        "divergence": "BULLISH"
       },
       "pivots": {
-        "daily": 1.45,
+        "daily": 1.47,
         "weekly": 1.42,
         "monthly": 1.5,
         "daily_levels": {
-          "r1": 1.47,
-          "r2": 1.49,
+          "r1": 1.48,
+          "r2": 1.5,
           "r3": 1.51,
-          "s1": 1.43,
-          "s2": 1.41,
-          "s3": 1.39
+          "s1": 1.45,
+          "s2": 1.44,
+          "s3": 1.42
         },
         "weekly_levels": {
           "r1": 1.46,
@@ -2235,35 +2191,35 @@
         }
       },
       "ema": {
-        "EMA_5": 1.45,
-        "EMA_8": 1.47,
-        "EMA_13": 1.49,
-        "EMA_21": 1.55,
-        "EMA_34": 1.66,
-        "EMA_55": 1.82,
-        "EMA_89": 2.04,
-        "EMA_144": 2.32,
-        "EMA_233": 2.67
+        "EMA_5": 1.43,
+        "EMA_8": 1.44,
+        "EMA_13": 1.48,
+        "EMA_21": 1.54,
+        "EMA_34": 1.64,
+        "EMA_55": 1.81,
+        "EMA_89": 2.03,
+        "EMA_144": 2.3,
+        "EMA_233": 2.66
       }
     },
     {
       "id": 20,
       "ticker": "SISE",
       "name": "Türkiye Şişe ve Cam Fabrikaları A.Ş.",
-      "close": 32.0,
-      "open": 32.42,
-      "high": 32.52,
-      "low": 31.78,
+      "close": 31.42,
+      "open": 32.2,
+      "high": 32.26,
+      "low": 31.42,
       "wema_bands": {
-        "mid": 33.39,
-        "upper_green": 31.72,
-        "lower_red": 35.06
+        "mid": 33.24,
+        "upper_green": 31.58,
+        "lower_red": 34.91
       },
       "scores": {
-        "total_score": -0.5,
+        "total_score": -2.0,
         "rsi_score": 0,
         "pivot_score": 0,
-        "order_block_score": -0.5
+        "order_block_score": -2.0
       },
       "order_block": {
         "bullish": {
@@ -2282,20 +2238,20 @@
         }
       },
       "rsi": {
-        "value": 41.59,
+        "value": 39.12,
         "divergence": "NONE"
       },
       "pivots": {
-        "daily": 32.27,
+        "daily": 32.1,
         "weekly": 31.59,
         "monthly": 32.79,
         "daily_levels": {
-          "r1": 32.79,
-          "r2": 33.13,
-          "r3": 33.65,
-          "s1": 31.93,
-          "s2": 31.41,
-          "s3": 31.07
+          "r1": 32.42,
+          "r2": 32.84,
+          "r3": 33.16,
+          "s1": 31.68,
+          "s2": 31.36,
+          "s3": 30.94
         },
         "weekly_levels": {
           "r1": 33.01,
@@ -2315,35 +2271,35 @@
         }
       },
       "ema": {
-        "EMA_5": 31.92,
-        "EMA_8": 32.04,
-        "EMA_13": 32.44,
-        "EMA_21": 33.09,
-        "EMA_34": 34.06,
-        "EMA_55": 35.44,
-        "EMA_89": 37.15,
-        "EMA_144": 38.76,
-        "EMA_233": 39.78
+        "EMA_5": 31.75,
+        "EMA_8": 31.9,
+        "EMA_13": 32.29,
+        "EMA_21": 32.93,
+        "EMA_34": 33.91,
+        "EMA_55": 35.3,
+        "EMA_89": 37.02,
+        "EMA_144": 38.66,
+        "EMA_233": 39.71
       }
     },
     {
       "id": 21,
       "ticker": "TAVHL",
       "name": "TAV Havalimanları Holding A.Ş.",
-      "close": 303.0,
-      "open": 296.25,
-      "high": 304.25,
-      "low": 293.5,
+      "close": 293.0,
+      "open": 304.5,
+      "high": 308.0,
+      "low": 293.0,
       "wema_bands": {
-        "mid": 285.68,
-        "upper_green": 271.39,
-        "lower_red": 299.96
+        "mid": 286.1,
+        "upper_green": 271.79,
+        "lower_red": 300.4
       },
       "scores": {
-        "total_score": -1.0,
+        "total_score": -0.5,
         "rsi_score": 0,
-        "pivot_score": -1.0,
-        "order_block_score": 0.0
+        "pivot_score": 0,
+        "order_block_score": -0.5
       },
       "order_block": {
         "bullish": {
@@ -2353,23 +2309,29 @@
           "entry3": 278.62,
           "status": "WAITING"
         },
-        "bearish": null
+        "bearish": {
+          "candle_date": "03/12/2026",
+          "entry1": 304.25,
+          "entry2": 306.94,
+          "entry3": 309.62,
+          "status": "WAITING"
+        }
       },
       "rsi": {
-        "value": 62.45,
+        "value": 53.85,
         "divergence": "NONE"
       },
       "pivots": {
-        "daily": 295.08,
+        "daily": 300.25,
         "weekly": 285.42,
         "monthly": 281.13,
         "daily_levels": {
-          "r1": 303.42,
-          "r2": 308.58,
-          "r3": 316.92,
-          "s1": 289.92,
-          "s2": 281.58,
-          "s3": 276.42
+          "r1": 307.0,
+          "r2": 311.0,
+          "r3": 317.75,
+          "s1": 296.25,
+          "s2": 289.5,
+          "s3": 285.5
         },
         "weekly_levels": {
           "r1": 294.33,
@@ -2389,35 +2351,35 @@
         }
       },
       "ema": {
-        "EMA_5": 294.4,
-        "EMA_8": 292.5,
-        "EMA_13": 291.13,
-        "EMA_21": 289.0,
-        "EMA_34": 285.77,
-        "EMA_55": 282.48,
-        "EMA_89": 280.63,
-        "EMA_144": 280.63,
-        "EMA_233": 279.74
+        "EMA_5": 293.93,
+        "EMA_8": 292.61,
+        "EMA_13": 291.4,
+        "EMA_21": 289.36,
+        "EMA_34": 286.19,
+        "EMA_55": 282.86,
+        "EMA_89": 280.91,
+        "EMA_144": 280.8,
+        "EMA_233": 279.86
       }
     },
     {
       "id": 22,
       "ticker": "TCELL",
       "name": "Turkcell İletişim Hizmetleri A.Ş.",
-      "close": 88.75,
-      "open": 89.05,
-      "high": 89.3,
-      "low": 87.65,
+      "close": 86.5,
+      "open": 89.0,
+      "high": 89.15,
+      "low": 86.5,
       "wema_bands": {
-        "mid": 91.86,
-        "upper_green": 87.27,
-        "lower_red": 96.45
+        "mid": 91.42,
+        "upper_green": 86.85,
+        "lower_red": 95.99
       },
       "scores": {
-        "total_score": 0.5,
-        "rsi_score": 0,
+        "total_score": 0.0,
+        "rsi_score": 2,
         "pivot_score": 0,
-        "order_block_score": 0.5
+        "order_block_score": -2.0
       },
       "order_block": {
         "bullish": {
@@ -2425,7 +2387,7 @@
           "entry1": 86.55,
           "entry2": 86.1,
           "entry3": 85.65,
-          "status": "WAITING"
+          "status": "ACTIVE"
         },
         "bearish": {
           "candle_date": "02/12/2026",
@@ -2436,20 +2398,20 @@
         }
       },
       "rsi": {
-        "value": 40.84,
-        "divergence": "NONE"
+        "value": 36.37,
+        "divergence": "BULLISH"
       },
       "pivots": {
-        "daily": 89.73,
+        "daily": 88.57,
         "weekly": 89.02,
         "monthly": 90.93,
         "daily_levels": {
-          "r1": 90.32,
-          "r2": 91.08,
-          "r3": 91.67,
-          "s1": 88.97,
-          "s2": 88.38,
-          "s3": 87.62
+          "r1": 89.48,
+          "r2": 90.22,
+          "r3": 91.13,
+          "s1": 87.83,
+          "s2": 86.92,
+          "s3": 86.18
         },
         "weekly_levels": {
           "r1": 93.03,
@@ -2469,29 +2431,29 @@
         }
       },
       "ema": {
-        "EMA_5": 89.04,
-        "EMA_8": 89.52,
-        "EMA_13": 90.37,
-        "EMA_21": 91.44,
-        "EMA_34": 92.82,
-        "EMA_55": 94.72,
-        "EMA_89": 97.22,
-        "EMA_144": 99.74,
-        "EMA_233": 101.11
+        "EMA_5": 88.2,
+        "EMA_8": 88.85,
+        "EMA_13": 89.82,
+        "EMA_21": 90.99,
+        "EMA_34": 92.46,
+        "EMA_55": 94.42,
+        "EMA_89": 96.99,
+        "EMA_144": 99.56,
+        "EMA_233": 100.98
       }
     },
     {
       "id": 23,
       "ticker": "THYAO",
       "name": "Türk Hava Yolları A.O.",
-      "close": 317.25,
-      "open": 319.0,
-      "high": 320.25,
-      "low": 314.75,
+      "close": 319.0,
+      "open": 318.75,
+      "high": 321.75,
+      "low": 316.75,
       "wema_bands": {
-        "mid": 310.96,
-        "upper_green": 295.41,
-        "lower_red": 326.51
+        "mid": 311.72,
+        "upper_green": 296.13,
+        "lower_red": 327.3
       },
       "scores": {
         "total_score": -0.5,
@@ -2501,10 +2463,10 @@
       },
       "order_block": {
         "bullish": {
-          "candle_date": "01/12/2026",
-          "entry1": 311.25,
-          "entry2": 309.12,
-          "entry3": 307.0,
+          "candle_date": "03/12/2026",
+          "entry1": 314.75,
+          "entry2": 313.38,
+          "entry3": 312.0,
           "status": "ACTIVE"
         },
         "bearish": {
@@ -2516,20 +2478,20 @@
         }
       },
       "rsi": {
-        "value": 59.19,
+        "value": 60.47,
         "divergence": "NONE"
       },
       "pivots": {
-        "daily": 320.67,
+        "daily": 317.42,
         "weekly": 317.0,
         "monthly": 297.4,
         "daily_levels": {
-          "r1": 325.58,
-          "r2": 331.92,
-          "r3": 336.83,
-          "s1": 314.33,
-          "s2": 309.42,
-          "s3": 303.08
+          "r1": 320.08,
+          "r2": 322.92,
+          "r3": 325.58,
+          "s1": 314.58,
+          "s2": 311.92,
+          "s3": 309.08
         },
         "weekly_levels": {
           "r1": 330.5,
@@ -2549,29 +2511,29 @@
         }
       },
       "ema": {
-        "EMA_5": 316.84,
-        "EMA_8": 316.78,
-        "EMA_13": 315.08,
-        "EMA_21": 310.4,
-        "EMA_34": 304.55,
-        "EMA_55": 300.78,
-        "EMA_89": 300.07,
-        "EMA_144": 300.77,
-        "EMA_233": 301.0
+        "EMA_5": 317.56,
+        "EMA_8": 317.27,
+        "EMA_13": 315.64,
+        "EMA_21": 311.18,
+        "EMA_34": 305.38,
+        "EMA_55": 301.43,
+        "EMA_89": 300.49,
+        "EMA_144": 301.03,
+        "EMA_233": 301.15
       }
     },
     {
       "id": 24,
       "ticker": "TOASO",
       "name": "Tofaş Türk Otomobil Fabrikası A.Ş.",
-      "close": 248.0,
-      "open": 254.5,
-      "high": 256.5,
-      "low": 243.1,
+      "close": 241.7,
+      "open": 250.0,
+      "high": 250.25,
+      "low": 237.6,
       "wema_bands": {
-        "mid": 250.2,
-        "upper_green": 237.69,
-        "lower_red": 262.71
+        "mid": 249.67,
+        "upper_green": 237.18,
+        "lower_red": 262.15
       },
       "scores": {
         "total_score": 0.5,
@@ -2596,20 +2558,20 @@
         }
       },
       "rsi": {
-        "value": 51.67,
+        "value": 48.06,
         "divergence": "NONE"
       },
       "pivots": {
-        "daily": 255.5,
+        "daily": 249.2,
         "weekly": 248.68,
         "monthly": 240.53,
         "daily_levels": {
-          "r1": 258.75,
-          "r2": 262.0,
-          "r3": 265.25,
-          "s1": 252.25,
-          "s2": 249.0,
-          "s3": 245.75
+          "r1": 255.3,
+          "r2": 262.6,
+          "r3": 268.7,
+          "s1": 241.9,
+          "s2": 235.8,
+          "s3": 228.5
         },
         "weekly_levels": {
           "r1": 266.07,
@@ -2629,15 +2591,15 @@
         }
       },
       "ema": {
-        "EMA_5": 250.15,
-        "EMA_8": 248.98,
-        "EMA_13": 246.99,
-        "EMA_21": 245.24,
-        "EMA_34": 246.02,
-        "EMA_55": 250.63,
-        "EMA_89": 258.22,
-        "EMA_144": 265.33,
-        "EMA_233": 267.31
+        "EMA_5": 247.33,
+        "EMA_8": 247.36,
+        "EMA_13": 246.23,
+        "EMA_21": 244.92,
+        "EMA_34": 245.77,
+        "EMA_55": 250.31,
+        "EMA_89": 257.86,
+        "EMA_144": 265.01,
+        "EMA_233": 267.09
       }
     },
     {
@@ -2645,13 +2607,13 @@
       "ticker": "TRALT",
       "name": "Türk Altın İşletmeleri A.Ş.",
       "close": 35.52,
-      "open": 35.54,
-      "high": 35.8,
-      "low": 34.92,
+      "open": 35.98,
+      "high": 36.24,
+      "low": 35.2,
       "wema_bands": {
-        "mid": 37.35,
-        "upper_green": 35.49,
-        "lower_red": 39.22
+        "mid": 37.24,
+        "upper_green": 35.38,
+        "lower_red": 39.1
       },
       "scores": {
         "total_score": 0.0,
@@ -2674,16 +2636,16 @@
         "divergence": "NONE"
       },
       "pivots": {
-        "daily": 35.69,
+        "daily": 35.41,
         "weekly": 34.66,
         "monthly": 35.56,
         "daily_levels": {
-          "r1": 36.33,
-          "r2": 36.97,
-          "r3": 37.61,
-          "s1": 35.05,
-          "s2": 34.41,
-          "s3": 33.77
+          "r1": 35.91,
+          "r2": 36.29,
+          "r3": 36.79,
+          "s1": 35.03,
+          "s2": 34.53,
+          "s3": 34.15
         },
         "weekly_levels": {
           "r1": 37.34,
@@ -2703,29 +2665,29 @@
         }
       },
       "ema": {
-        "EMA_5": 35.13,
-        "EMA_8": 35.14,
-        "EMA_13": 35.46,
-        "EMA_21": 36.18,
-        "EMA_34": 37.59,
-        "EMA_55": 39.69,
-        "EMA_89": 41.88,
-        "EMA_144": 43.18,
-        "EMA_233": 42.62
+        "EMA_5": 35.26,
+        "EMA_8": 35.23,
+        "EMA_13": 35.47,
+        "EMA_21": 36.12,
+        "EMA_34": 37.47,
+        "EMA_55": 39.54,
+        "EMA_89": 41.74,
+        "EMA_144": 43.08,
+        "EMA_233": 42.56
       }
     },
     {
       "id": 26,
       "ticker": "TRMET",
       "name": "TRMET",
-      "close": 107.0,
-      "open": 106.0,
-      "high": 109.1,
-      "low": 106.0,
+      "close": 105.9,
+      "open": 107.8,
+      "high": 109.3,
+      "low": 105.7,
       "wema_bands": {
-        "mid": 110.45,
-        "upper_green": 104.93,
-        "lower_red": 115.98
+        "mid": 110.29,
+        "upper_green": 104.78,
+        "lower_red": 115.81
       },
       "scores": {
         "total_score": 0.5,
@@ -2742,28 +2704,28 @@
           "status": "WAITING"
         },
         "bearish": {
-          "candle_date": "20/11/2026",
-          "entry1": 111.9,
-          "entry2": 112.68,
-          "entry3": 113.45,
+          "candle_date": "03/12/2026",
+          "entry1": 109.1,
+          "entry2": 109.88,
+          "entry3": 110.65,
           "status": "WAITING"
         }
       },
       "rsi": {
-        "value": 48.43,
+        "value": 47.21,
         "divergence": "NONE"
       },
       "pivots": {
-        "daily": 105.7,
+        "daily": 107.37,
         "weekly": 101.92,
         "monthly": 103.23,
         "daily_levels": {
-          "r1": 109.9,
-          "r2": 112.6,
-          "r3": 116.8,
-          "s1": 103.0,
-          "s2": 98.8,
-          "s3": 96.1
+          "r1": 108.73,
+          "r2": 110.47,
+          "r3": 111.83,
+          "s1": 105.63,
+          "s2": 104.27,
+          "s3": 102.53
         },
         "weekly_levels": {
           "r1": 108.58,
@@ -2783,35 +2745,35 @@
         }
       },
       "ema": {
-        "EMA_5": 104.42,
-        "EMA_8": 104.26,
-        "EMA_13": 105.01,
-        "EMA_21": 106.8,
-        "EMA_34": 110.11,
-        "EMA_55": 114.42,
-        "EMA_89": 118.24,
-        "EMA_144": 120.06,
-        "EMA_233": 118.01
+        "EMA_5": 104.92,
+        "EMA_8": 104.63,
+        "EMA_13": 105.14,
+        "EMA_21": 106.72,
+        "EMA_34": 109.87,
+        "EMA_55": 114.12,
+        "EMA_89": 117.97,
+        "EMA_144": 119.87,
+        "EMA_233": 117.91
       }
     },
     {
       "id": 27,
       "ticker": "TTKOM",
       "name": "Türk Telekomünikasyon A.Ş.",
-      "close": 46.1,
-      "open": 46.96,
-      "high": 46.96,
-      "low": 45.66,
+      "close": 44.86,
+      "open": 46.34,
+      "high": 46.36,
+      "low": 44.76,
       "wema_bands": {
-        "mid": 48.05,
-        "upper_green": 45.65,
-        "lower_red": 50.45
+        "mid": 47.78,
+        "upper_green": 45.39,
+        "lower_red": 50.17
       },
       "scores": {
-        "total_score": 0.5,
+        "total_score": -0.5,
         "rsi_score": 0,
         "pivot_score": 0,
-        "order_block_score": 0.5
+        "order_block_score": -0.5
       },
       "order_block": {
         "bullish": {
@@ -2819,7 +2781,7 @@
           "entry1": 44.36,
           "entry2": 44.03,
           "entry3": 43.71,
-          "status": "WAITING"
+          "status": "ACTIVE"
         },
         "bearish": {
           "candle_date": "02/12/2026",
@@ -2830,20 +2792,20 @@
         }
       },
       "rsi": {
-        "value": 40.9,
+        "value": 36.74,
         "divergence": "NONE"
       },
       "pivots": {
-        "daily": 47.04,
+        "daily": 46.24,
         "weekly": 46.17,
         "monthly": 47.5,
         "daily_levels": {
-          "r1": 47.52,
-          "r2": 48.08,
-          "r3": 48.56,
-          "s1": 46.48,
-          "s2": 46.0,
-          "s3": 45.44
+          "r1": 46.82,
+          "r2": 47.54,
+          "r3": 48.12,
+          "s1": 45.52,
+          "s2": 44.94,
+          "s3": 44.22
         },
         "weekly_levels": {
           "r1": 48.33,
@@ -2863,35 +2825,35 @@
         }
       },
       "ema": {
-        "EMA_5": 46.3,
-        "EMA_8": 46.54,
-        "EMA_13": 47.04,
-        "EMA_21": 47.68,
-        "EMA_34": 48.54,
-        "EMA_55": 49.78,
-        "EMA_89": 51.51,
-        "EMA_144": 53.46,
-        "EMA_233": 54.78
+        "EMA_5": 45.82,
+        "EMA_8": 46.17,
+        "EMA_13": 46.73,
+        "EMA_21": 47.42,
+        "EMA_34": 48.33,
+        "EMA_55": 49.6,
+        "EMA_89": 51.36,
+        "EMA_144": 53.34,
+        "EMA_233": 54.7
       }
     },
     {
       "id": 28,
       "ticker": "TUPRS",
       "name": "Türkiye Petrol Rafinerileri A.Ş.",
-      "close": 352.25,
-      "open": 349.5,
-      "high": 356.0,
-      "low": 347.25,
+      "close": 326.5,
+      "open": 350.5,
+      "high": 351.5,
+      "low": 326.5,
       "wema_bands": {
-        "mid": 341.3,
-        "upper_green": 324.24,
-        "lower_red": 358.37
+        "mid": 340.05,
+        "upper_green": 323.04,
+        "lower_red": 357.05
       },
       "scores": {
-        "total_score": 1.5,
+        "total_score": -3.0,
         "rsi_score": 0,
-        "pivot_score": -0.5,
-        "order_block_score": 2.0
+        "pivot_score": 0,
+        "order_block_score": -3.0
       },
       "order_block": {
         "bullish": {
@@ -2899,31 +2861,31 @@
           "entry1": 330.5,
           "entry2": 328.5,
           "entry3": 326.5,
-          "status": "WAITING"
+          "status": "ACTIVE"
         },
         "bearish": {
-          "candle_date": "05/11/2026",
-          "entry1": 352.0,
-          "entry2": 355.75,
-          "entry3": 359.5,
-          "status": "ACTIVE"
+          "candle_date": "03/12/2026",
+          "entry1": 356.0,
+          "entry2": 358.19,
+          "entry3": 360.38,
+          "status": "WAITING"
         }
       },
       "rsi": {
-        "value": 55.43,
+        "value": 42.39,
         "divergence": "NONE"
       },
       "pivots": {
-        "daily": 343.42,
+        "daily": 351.83,
         "weekly": 327.67,
         "monthly": 336.58,
         "daily_levels": {
-          "r1": 352.83,
-          "r2": 358.92,
-          "r3": 368.33,
-          "s1": 337.33,
-          "s2": 327.92,
-          "s3": 321.83
+          "r1": 356.42,
+          "r2": 360.58,
+          "r3": 365.17,
+          "s1": 347.67,
+          "s2": 343.08,
+          "s3": 338.92
         },
         "weekly_levels": {
           "r1": 342.08,
@@ -2943,29 +2905,29 @@
         }
       },
       "ema": {
-        "EMA_5": 340.32,
-        "EMA_8": 337.43,
-        "EMA_13": 337.12,
-        "EMA_21": 340.19,
-        "EMA_34": 346.26,
-        "EMA_55": 350.31,
-        "EMA_89": 344.93,
-        "EMA_144": 327.28,
-        "EMA_233": 299.46
+        "EMA_5": 335.71,
+        "EMA_8": 335.0,
+        "EMA_13": 335.61,
+        "EMA_21": 338.94,
+        "EMA_34": 345.13,
+        "EMA_55": 349.46,
+        "EMA_89": 344.52,
+        "EMA_144": 327.27,
+        "EMA_233": 299.69
       }
     },
     {
       "id": 29,
       "ticker": "VAKBN",
       "name": "Türkiye Vakıflar Bankası T.A.O.",
-      "close": 30.64,
-      "open": 30.12,
-      "high": 30.82,
-      "low": 29.96,
+      "close": 30.32,
+      "open": 30.82,
+      "high": 30.96,
+      "low": 30.24,
       "wema_bands": {
-        "mid": 31.86,
-        "upper_green": 30.27,
-        "lower_red": 33.46
+        "mid": 31.76,
+        "upper_green": 30.17,
+        "lower_red": 33.35
       },
       "scores": {
         "total_score": 0.5,
@@ -2990,20 +2952,20 @@
         }
       },
       "rsi": {
-        "value": 42.39,
+        "value": 40.78,
         "divergence": "NONE"
       },
       "pivots": {
-        "daily": 30.19,
+        "daily": 30.47,
         "weekly": 31.15,
         "monthly": 30.83,
         "daily_levels": {
-          "r1": 30.55,
-          "r2": 30.99,
-          "r3": 31.35,
-          "s1": 29.75,
-          "s2": 29.39,
-          "s3": 28.95
+          "r1": 30.99,
+          "r2": 31.33,
+          "r3": 31.85,
+          "s1": 30.13,
+          "s2": 29.61,
+          "s3": 29.27
         },
         "weekly_levels": {
           "r1": 33.03,
@@ -3023,35 +2985,35 @@
         }
       },
       "ema": {
-        "EMA_5": 30.63,
-        "EMA_8": 30.99,
-        "EMA_13": 31.39,
-        "EMA_21": 31.72,
-        "EMA_34": 32.0,
-        "EMA_55": 32.21,
-        "EMA_89": 32.32,
-        "EMA_144": 32.26,
-        "EMA_233": 31.73
+        "EMA_5": 30.53,
+        "EMA_8": 30.84,
+        "EMA_13": 31.24,
+        "EMA_21": 31.6,
+        "EMA_34": 31.91,
+        "EMA_55": 32.14,
+        "EMA_89": 32.27,
+        "EMA_144": 32.24,
+        "EMA_233": 31.71
       }
     },
     {
       "id": 30,
       "ticker": "YKBNK",
       "name": "Yapı ve Kredi Bankası A.Ş.",
-      "close": 32.94,
-      "open": 32.82,
-      "high": 33.16,
-      "low": 32.32,
+      "close": 32.72,
+      "open": 33.08,
+      "high": 33.38,
+      "low": 32.5,
       "wema_bands": {
-        "mid": 35.4,
-        "upper_green": 33.63,
-        "lower_red": 37.17
+        "mid": 35.26,
+        "upper_green": 33.5,
+        "lower_red": 37.03
       },
       "scores": {
-        "total_score": 1.5,
+        "total_score": 0.5,
         "rsi_score": 1,
         "pivot_score": 0,
-        "order_block_score": 0.5
+        "order_block_score": -0.5
       },
       "order_block": {
         "bullish": {
@@ -3062,28 +3024,28 @@
           "status": "ACTIVE"
         },
         "bearish": {
-          "candle_date": "30/11/2026",
-          "entry1": 33.04,
-          "entry2": 33.48,
-          "entry3": 33.93,
+          "candle_date": "03/12/2026",
+          "entry1": 33.16,
+          "entry2": 33.37,
+          "entry3": 33.58,
           "status": "WAITING"
         }
       },
       "rsi": {
-        "value": 34.11,
+        "value": 33.14,
         "divergence": "NONE"
       },
       "pivots": {
-        "daily": 32.85,
+        "daily": 32.81,
         "weekly": 33.77,
         "monthly": 34.37,
         "daily_levels": {
-          "r1": 33.23,
-          "r2": 33.69,
-          "r3": 34.07,
-          "s1": 32.39,
-          "s2": 32.01,
-          "s3": 31.55
+          "r1": 33.29,
+          "r2": 33.65,
+          "r3": 34.13,
+          "s1": 32.45,
+          "s2": 31.97,
+          "s3": 31.61
         },
         "weekly_levels": {
           "r1": 36.29,
@@ -3103,15 +3065,15 @@
         }
       },
       "ema": {
-        "EMA_5": 33.27,
-        "EMA_8": 33.82,
-        "EMA_13": 34.51,
-        "EMA_21": 35.09,
-        "EMA_34": 35.46,
-        "EMA_55": 35.66,
-        "EMA_89": 35.8,
-        "EMA_144": 35.87,
-        "EMA_233": 35.57
+        "EMA_5": 33.08,
+        "EMA_8": 33.57,
+        "EMA_13": 34.26,
+        "EMA_21": 34.88,
+        "EMA_34": 35.3,
+        "EMA_55": 35.55,
+        "EMA_89": 35.73,
+        "EMA_144": 35.83,
+        "EMA_233": 35.54
       }
     }
   ],
